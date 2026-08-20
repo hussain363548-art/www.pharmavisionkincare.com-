@@ -1,0 +1,1085 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Pharma Skincarees — Clinically crafted, luxury skincare for healthy, radiant skin.">
+<title>Pharma Vision — The Science of Radiance</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
+
+<style>
+:root {
+  --bg-pearl: #FCFCFC; --bg-light: #FDFBF7; --bg-tint: #F9F6F0; --green: #141815; --green-deep: #000000; --green-soft: #2D4A3E;
+  --gold: #BD9B60; --gold-light: #D4BE8F; --gold-dark: #A68A4E; --text: #141815; --text-soft: #4A524C; --text-muted: #6b7270;
+  --white: #FFFFFF; --glass: rgba(255, 255, 255, 0.85); --glass-strong: rgba(255, 255, 255, 0.95); --glass-border: rgba(255, 255, 255, 0.7);
+  --shadow-soft: 0 15px 50px rgba(189, 155, 96, 0.08); --shadow-md: 0 25px 70px rgba(189, 155, 96, 0.12); --shadow-lg: 0 50px 100px rgba(20, 24, 21, 0.15);
+  --radius-sm: 8px; --radius-md: 16px; --radius-lg: 24px; --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --pk-green: #01411C; --pk-green-light: #0A6E3A; --pk-white: #FFFFFF; --pk-gold: #BD9B60;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; width: 100%; overflow-x: hidden; }
+body { font-family: 'Jost', sans-serif; background: #FFFFFF; color: var(--text); line-height: 1.6; overflow-x: hidden; width: 100%; max-width: 100%; font-weight: 300; letter-spacing: 0.02em; font-size: 16px; }
+h1, h2, h3, h4 { font-family: 'Cormorant Garamond', serif; font-weight: 400; line-height: 1.1; letter-spacing: -0.02em; }
+img { max-width: 100%; height: auto; display: block; }
+a { text-decoration: none; color: inherit; }
+button { font-family: inherit; cursor: pointer; border: none; background: none; }
+ul { list-style: none; }
+::selection { background: var(--gold); color: var(--white); }
+::-webkit-scrollbar { width: 10px; } ::-webkit-scrollbar-track { background: var(--bg-light); } ::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 10px; border: 2px solid var(--white); }
+
+.container { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 4rem; }
+section { padding: clamp(3rem, 6vw, 6rem) 0; position: relative; }
+.eyebrow { display: inline-flex; align-items: center; gap: 0.75rem; font-size: 0.8rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.35em; color: var(--gold-dark); margin-bottom: 1.5rem; }
+.eyebrow::before { content: ''; width: 40px; height: 1px; background: var(--gold); }
+.section-title { font-size: clamp(2.2rem, 7vw, 5rem); margin-bottom: 1.5rem; color: var(--text); }
+.section-title em { font-style: italic; color: var(--gold-dark); font-weight: 500; }
+.section-subtitle { font-size: 1.1rem; color: var(--text-soft); max-width: 680px; margin-bottom: 4rem; font-weight: 300; line-height: 1.8; }
+.section-header { margin-bottom: 4rem; }
+.section-header.center { text-align: center; }
+.section-header.center .section-subtitle { margin-left: auto; margin-right: auto; }
+.section-header.center .eyebrow { justify-content: center; }
+.section-header.center .eyebrow::after { content: ''; width: 40px; height: 1px; background: var(--gold); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.8rem; padding: 1.2rem 2.5rem; font-size: 0.8rem; font-weight: 500; letter-spacing: 0.3em; text-transform: uppercase; border-radius: 2px; transition: all 0.4s var(--ease); position: relative; overflow: hidden; white-space: nowrap; min-height: 48px; cursor: pointer; }
+.btn-primary { background: var(--text); color: var(--white); border: 1px solid var(--text); }
+.btn-primary:hover { background: #000; transform: translateY(-3px); box-shadow: 0 20px 40px rgba(20, 24, 21, 0.35); }
+.btn-outline { background: transparent; color: var(--text); border: 1px solid var(--gold); }
+.btn-outline:hover { background: var(--gold); color: var(--white); transform: translateY(-3px); }
+.btn-gold { background: var(--gold); color: var(--white); border: 1px solid var(--gold); }
+.btn-gold:hover { background: var(--gold-dark); border-color: var(--gold-dark); transform: translateY(-3px); }
+.btn-whatsapp { background: #25D366; color: #fff; border: 1px solid #25D366; }
+.btn-whatsapp:hover { background: #128C7E; border-color: #128C7E; transform: translateY(-3px); box-shadow: 0 15px 35px rgba(37,211,102,0.35); }
+
+.top-bar { background: var(--pk-green); color: var(--white); padding: 0.75rem 0; text-align: center; font-size: 0.78rem; letter-spacing: 0.2em; text-transform: uppercase; position: relative; z-index: 1001; overflow: hidden; }
+.top-bar p { opacity: 0.95; display: inline-flex; align-items: center; gap: 0.6rem; }
+.top-bar .azadi-star { color: var(--pk-gold); font-size: 0.9rem; animation: starPulse 2s ease-in-out infinite; }
+.top-bar .azadi-percent { color: var(--pk-gold); font-weight: 600; font-size: 0.95rem; letter-spacing: 0.15em; }
+@keyframes starPulse { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.6; transform: scale(1.2); } }
+.top-bar::before { content: ''; position: absolute; top: 0; left: -100%; width: 100%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.08), transparent); animation: topBarShimmer 4s ease-in-out infinite; }
+@keyframes topBarShimmer { 0% { left: -100%; } 100% { left: 100%; } }
+
+.azadi-banner { position: relative; padding: 0; overflow: hidden; background: linear-gradient(135deg, var(--pk-green) 0%, #0A2E1A 40%, #0D3B22 70%, var(--pk-green) 100%); }
+.azadi-banner-inner { position: relative; display: flex; align-items: center; justify-content: center; gap: clamp(2rem, 5vw, 5rem); padding: clamp(3rem, 6vw, 5rem) 4rem; min-height: 280px; z-index: 2; }
+.azadi-banner-text { text-align: center; color: var(--white); max-width: 700px; }
+.azadi-banner-text .azadi-tag { display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(189,155,96,0.2); border: 1px solid rgba(189,155,96,0.5); padding: 0.5rem 1.5rem; border-radius: 2px; font-size: 0.7rem; font-weight: 500; letter-spacing: 0.35em; text-transform: uppercase; color: var(--pk-gold); margin-bottom: 1.5rem; }
+.azadi-banner-text .azadi-tag i { font-size: 0.8rem; }
+.azadi-banner-text h2 { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.5rem, 6vw, 4.5rem); color: var(--white); margin-bottom: 0.75rem; font-weight: 400; line-height: 1.1; }
+.azadi-banner-text h2 em { font-style: italic; color: var(--pk-gold); }
+.azadi-banner-text .azadi-percent-big { font-family: 'Cormorant Garamond', serif; font-size: clamp(4rem, 10vw, 8rem); font-weight: 300; color: var(--pk-gold); line-height: 1; margin: 0.5rem 0; text-shadow: 0 0 60px rgba(189,155,96,0.3); }
+.azadi-banner-text .azadi-percent-big span { font-size: 0.4em; vertical-align: super; }
+.azadi-banner-text p { color: rgba(255,255,255,0.85); font-size: 1.05rem; margin-bottom: 2rem; line-height: 1.7; max-width: 500px; margin-left: auto; margin-right: auto; }
+.azadi-banner .btn-azadi { background: var(--pk-gold); color: var(--pk-green); border: 1px solid var(--pk-gold); font-weight: 600; }
+.azadi-banner .btn-azadi:hover { background: var(--white); border-color: var(--white); color: var(--pk-green); transform: translateY(-3px); box-shadow: 0 20px 40px rgba(189,155,96,0.3); }
+.azadi-banner-deco { position: absolute; inset: 0; z-index: 1; pointer-events: none; overflow: hidden; }
+.azadi-banner-deco .deco-circle { position: absolute; border-radius: 50%; border: 1px solid rgba(189,155,96,0.1); }
+.azadi-banner-deco .deco-circle:nth-child(1) { width: 500px; height: 500px; top: -200px; right: -150px; }
+.azadi-banner-deco .deco-circle:nth-child(2) { width: 300px; height: 300px; bottom: -100px; left: -80px; }
+.azadi-banner-deco .deco-circle:nth-child(3) { width: 150px; height: 150px; top: 50%; left: 10%; border-color: rgba(189,155,96,0.06); }
+.azadi-banner-deco .crescent-star { position: absolute; top: 1.5rem; right: 2rem; font-size: 2.5rem; color: rgba(189,155,96,0.15); }
+.azadi-banner-deco .crescent-star-2 { position: absolute; bottom: 1.5rem; left: 2rem; font-size: 1.8rem; color: rgba(189,155,96,0.1); }
+.azadi-timer { display: inline-flex; gap: 1rem; margin-bottom: 2rem; }
+.azadi-timer-item { display: flex; flex-direction: column; align-items: center; background: rgba(255,255,255,0.08); border: 1px solid rgba(189,155,96,0.25); border-radius: 4px; padding: 0.6rem 1rem; min-width: 60px; }
+.azadi-timer-item .timer-num { font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; color: var(--pk-gold); font-weight: 500; line-height: 1; }
+.azadi-timer-item .timer-label { font-size: 0.55rem; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(255,255,255,0.6); margin-top: 0.25rem; }
+
+.loader { position: fixed; inset: 0; background: #FFF; z-index: 9999; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 1.5rem; transition: opacity 0.8s var(--ease), visibility 0.8s var(--ease); }
+.loader.hidden { opacity: 0; visibility: hidden; }
+.loader-logo { display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+.loader-logo img { height: 80px; width: auto; }
+.loader-bar { width: 200px; height: 2px; background: rgba(189, 155, 96, 0.1); overflow: hidden; position: relative; margin-top: 1rem; }
+.loader-bar::after { content: ''; position: absolute; inset: 0; background: var(--gold); transform-origin: left; animation: loadBar 1.8s var(--ease) infinite; }
+@keyframes loadBar { 0% { transform: scaleX(0); transform-origin: left; } 50% { transform: scaleX(1); transform-origin: left; } 50.01% { transform: scaleX(1); transform-origin: right; } 100% { transform: scaleX(0); transform-origin: right; } }
+
+.welcome-overlay { position: fixed; inset: 0; background: rgba(20, 24, 21, 0.85); z-index: 9000; display: flex; align-items: center; justify-content: center; padding: 1.5rem; opacity: 0; visibility: hidden; transition: opacity 0.6s var(--ease), visibility 0.6s var(--ease); backdrop-filter: blur(8px); }
+.welcome-overlay.active { opacity: 1; visibility: visible; }
+.welcome-card { background: var(--white); border-radius: var(--radius-lg); max-width: 450px; width: 100%; max-height: 90vh; overflow-y: auto; overflow-x: hidden; box-shadow: var(--shadow-lg); transform: scale(0.9) translateY(20px); opacity: 0; transition: all 0.7s var(--ease) 0.2s; position: relative; border: 1px solid rgba(189, 155, 96, 0.3); }
+.welcome-overlay.active .welcome-card { transform: scale(1) translateY(0); opacity: 1; }
+.welcome-image { width: 100%; height: auto; position: relative; overflow: hidden; background: var(--bg-light); display: flex; align-items: center; justify-content: center; padding: 3rem 2rem 2rem; }
+.welcome-image img { width: auto; max-width: 80%; height: auto; max-height: 120px; object-fit: contain; }
+.welcome-body { padding: 2rem 2rem 2.5rem; text-align: center; }
+.welcome-body h2 { font-size: 2.2rem; margin-bottom: 0.75rem; } .welcome-body h2 em { font-style: italic; color: var(--gold-dark); }
+.welcome-body p { color: var(--text-soft); font-size: 1rem; margin-bottom: 0.5rem; line-height: 1.6; }
+.welcome-azadi-tag { display: inline-flex; align-items: center; gap: 0.4rem; background: var(--pk-green); color: var(--pk-gold); padding: 0.4rem 1rem; border-radius: 2px; font-size: 0.65rem; font-weight: 600; letter-spacing: 0.25em; text-transform: uppercase; margin-bottom: 1.25rem; }
+.welcome-body .btn { width: 100%; padding: 1rem 2rem; }
+
+.navbar { position: fixed; top: 38px; left: 0; width: 100%; z-index: 1000; padding: 1.5rem 0; transition: all 0.4s var(--ease); }
+.navbar.scrolled { background: var(--glass-strong); backdrop-filter: blur(10px); box-shadow: 0 10px 30px rgba(189, 155, 96, 0.08); padding: 1rem 0; border-bottom: 1px solid var(--gold); top: 0; }
+.nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
+.logo { display: flex; align-items: center; gap: 0.6rem; cursor: pointer; }
+.logo-img { height: 50px; width: auto; object-fit: contain; transition: height 0.4s var(--ease); }
+.navbar.scrolled .logo-img { height: 40px; }
+.nav-links { display: flex; gap: 3rem; align-items: center; }
+.nav-links a { font-size: 0.85rem; font-weight: 400; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text); position: relative; padding: 0.25rem 0; transition: color 0.3s var(--ease); cursor: pointer; }
+.nav-links a::after { content: ''; position: absolute; bottom: -2px; left: 0; width: 0; height: 1px; background: var(--gold); transition: width 0.4s var(--ease); }
+.nav-links a:hover { color: var(--gold-dark); } .nav-links a:hover::after { width: 100%; }
+.nav-actions { display: flex; gap: 1rem; align-items: center; }
+.nav-icon { width: 46px; height: 46px; display: flex; align-items: center; justify-content: center; border-radius: 50%; color: var(--text); font-size: 1rem; transition: all 0.3s var(--ease); position: relative; border: 1px solid transparent; background: transparent; }
+.nav-icon:hover { background: var(--bg-light); color: var(--gold-dark); border-color: var(--gold); }
+.cart-count { position: absolute; top: 2px; right: 2px; width: 18px; height: 18px; background: var(--gold); color: var(--white); border-radius: 50%; font-size: 0.65rem; display: flex; align-items: center; justify-content: center; font-weight: 600; border: 1px solid var(--white); }
+.hamburger { display: none; flex-direction: column; gap: 5px; width: 46px; height: 46px; align-items: center; justify-content: center; border-radius: 50%; border: 1px solid transparent; z-index: 1001; background: transparent; }
+.hamburger span { width: 22px; height: 2px; background: var(--text); transition: all 0.3s var(--ease); }
+.hamburger.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); background: var(--gold); }
+.hamburger.active span:nth-child(2) { opacity: 0; }
+.hamburger.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); background: var(--gold); }
+
+.menu-overlay { position: fixed; inset: 0; background: rgba(20, 24, 21, 0.6); z-index: 998; opacity: 0; visibility: hidden; transition: opacity 0.4s var(--ease), visibility 0.4s var(--ease); backdrop-filter: blur(4px); }
+.menu-overlay.active { opacity: 1; visibility: visible; }
+.mobile-menu { position: fixed; top: 0; right: -100%; width: 100%; max-width: 320px; height: 100vh; background: var(--white); z-index: 999; padding: 6rem 2rem 3rem; transition: right 0.5s var(--ease); border-left: 1px solid var(--gold); box-shadow: -10px 0 40px rgba(0,0,0,0.1); }
+.mobile-menu.active { right: 0; }
+.mobile-menu a { display: block; font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; color: var(--text); padding: 1rem 0; border-bottom: 1px solid rgba(189, 155, 96, 0.2); transition: color 0.3s var(--ease); cursor: pointer; }
+.mobile-menu a:hover { color: var(--gold); }
+
+.page-view { display: none; animation: fadeIn 0.5s ease; }
+.page-view.active { display: block; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+.hero-banner { padding: 8rem 0 3rem; background: transparent; position: relative; }
+.hero-slider-wrapper { position: relative; width: 100%; height: clamp(300px, 50vw, 550px); border-radius: var(--radius-lg); overflow: hidden; border: 2px solid var(--gold); box-shadow: var(--shadow-md); }
+.hero-slide { position: absolute; inset: 0; opacity: 0; transition: opacity 0.8s ease, transform 0.8s ease; transform: scale(1.03); z-index: 1; }
+.hero-slide.active-slide { opacity: 1; transform: scale(1); z-index: 2; }
+.hero-slide img { width: 100%; height: 100%; object-fit: cover; background: var(--bg-light); }
+.hero-slide-overlay { position: absolute; inset: 0; background: linear-gradient(to right, rgba(20, 24, 21, 0.88) 0%, rgba(20, 24, 21, 0.55) 50%, transparent 100%); display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: clamp(1.5rem, 5vw, 5rem); }
+.hero-slide-overlay .eyebrow { color: var(--gold-light); margin-bottom: 1.5rem; opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease 0.2s, transform 0.6s ease 0.2s; }
+.hero-slide-overlay .slide-heading { font-family: 'Cormorant Garamond', serif; font-size: clamp(2rem, 5vw, 3.5rem); color: var(--white); margin-bottom: 1rem; font-weight: 400; line-height: 1.15; opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease 0.35s, transform 0.6s ease 0.35s; }
+.hero-slide-overlay .slide-heading em { font-style: italic; color: var(--gold-light); }
+.hero-slide-overlay p { color: rgba(255,255,255,0.9); max-width: 450px; font-size: 1.05rem; margin-bottom: 2.5rem; text-shadow: 0 2px 8px rgba(0,0,0,0.4); line-height: 1.7; opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease 0.5s, transform 0.6s ease 0.5s; }
+.hero-slide-overlay .btn { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease 0.65s, transform 0.6s ease 0.65s; }
+.hero-slide.active-slide .hero-slide-overlay .eyebrow,
+.hero-slide.active-slide .hero-slide-overlay .slide-heading,
+.hero-slide.active-slide .hero-slide-overlay p,
+.hero-slide.active-slide .hero-slide-overlay .btn { opacity: 1; transform: translateY(0); }
+
+.slider-arrow { position: absolute; top: 50%; transform: translateY(-50%); z-index: 10; width: 52px; height: 52px; border-radius: 50%; background: rgba(255,255,255,0.15); backdrop-filter: blur(6px); border: 1px solid rgba(189, 155, 96, 0.5); color: var(--white); font-size: 1.1rem; display: flex; align-items: center; justify-content: center; transition: all 0.4s var(--ease); cursor: pointer; }
+.slider-arrow:hover { background: var(--gold); border-color: var(--gold); transform: translateY(-50%) scale(1.1); }
+.slider-arrow.prev { left: 1.5rem; }
+.slider-arrow.next { right: 1.5rem; }
+
+.slider-dots { position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%); z-index: 10; display: flex; gap: 0.75rem; align-items: center; }
+.slider-dot { width: 12px; height: 12px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,0.7); background: transparent; transition: all 0.4s ease; cursor: pointer; }
+.slider-dot.active-dot { background: var(--gold); border-color: var(--gold); transform: scale(1.25); box-shadow: 0 0 12px rgba(189, 155, 96, 0.5); }
+.slider-dot:hover { border-color: var(--gold-light); }
+
+.slider-progress { position: absolute; bottom: 0; left: 0; width: 100%; height: 3px; background: rgba(255,255,255,0.15); z-index: 10; }
+.slider-progress-fill { height: 100%; background: var(--gold); width: 0; }
+.slider-progress-fill.animate { transition: width 3s linear; width: 100%; }
+
+.marquee-section { padding: 2rem 0; background: #FFFFFF; overflow: hidden; border-top: 1px solid var(--gold); border-bottom: 1px solid var(--gold); }
+.marquee-row { display: flex; overflow: hidden; user-select: none; margin: 0.5rem 0; }
+.marquee-track { display: flex; gap: 5rem; white-space: nowrap; flex-shrink: 0; animation: scroll-left 30s linear infinite; will-change: transform; }
+.marquee-row.reverse .marquee-track { animation: scroll-right 40s linear infinite; }
+.marquee-track span { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.5rem, 6vw, 4.5rem); font-weight: 400; font-style: italic; color: var(--text); display: inline-flex; align-items: center; gap: 5rem; }
+.marquee-track span::after { content: '✦'; font-size: 1.5rem; color: var(--gold); font-style: normal; }
+@keyframes scroll-left { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@keyframes scroll-right { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+
+.products { background: transparent; }
+.product-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; align-items: stretch; }
+.product-grid > div { display: flex; min-width: 0; }
+.product-card { background: var(--white); border-radius: var(--radius-md); overflow: hidden; transition: all 0.5s var(--ease); position: relative; border: 1px solid var(--gold); box-shadow: 0 10px 30px rgba(189, 155, 96, 0.06); display: flex; flex-direction: column; height: 100%; width: 100%; cursor: pointer; min-width: 0; }
+.product-card:hover { transform: translateY(-10px); box-shadow: 0 20px 50px rgba(189, 155, 96, 0.25); border-color: var(--gold-dark); }
+.product-image { position: relative; width: 100%; padding-top: 100%; overflow: hidden; background: var(--bg-light); border-bottom: 1px solid var(--gold); }
+.product-image img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: contain; padding: 8px; background: var(--bg-light); transition: transform 1s var(--ease); }
+.product-card:hover .product-image img { transform: scale(1.08); }
+.product-badge { position: absolute; bottom: 1.5rem; left: 1.5rem; padding: 0.4rem 1rem; background: var(--white); border: 1px solid var(--gold); border-radius: 2px; font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold-dark); font-weight: 500; z-index: 2; }
+.product-badge.sale { background: var(--text); color: var(--white); border-color: var(--text); }
+.product-badge.new { background: var(--gold); color: var(--white); border-color: var(--gold); }
+.product-badge.azadi { background: var(--pk-green); color: var(--pk-gold); border-color: var(--pk-green); letter-spacing: 0.15em; }
+.wishlist-btn { position: absolute; top: 1.5rem; right: 1.5rem; width: 40px; height: 40px; border-radius: 50%; background: var(--white); border: 1px solid var(--gold); display: flex; align-items: center; justify-content: center; color: var(--gold-dark); font-size: 1rem; transition: all 0.3s var(--ease); opacity: 0; transform: translateY(-8px); z-index: 2; cursor: pointer; }
+.product-card:hover .wishlist-btn { opacity: 1; transform: translateY(0); }
+.wishlist-btn:hover { background: var(--gold); color: var(--white); border-color: var(--gold); }
+.wishlist-btn.active-wish { opacity: 1; transform: translateY(0); background: var(--gold); color: var(--white); border-color: var(--gold); }
+.product-quick-add { width: 100%; margin-top: 1.5rem; padding: 1.1rem; background: var(--text); color: var(--white); border: 1px solid var(--text); border-radius: 2px; font-size: 0.75rem; letter-spacing: 0.25em; text-transform: uppercase; font-weight: 500; transition: opacity 0.4s var(--ease), background 0.3s var(--ease); min-height: 48px; opacity: 0; pointer-events: none; cursor: pointer; }
+.product-card:hover .product-quick-add { opacity: 1; pointer-events: auto; }
+.product-quick-add:hover { background: #000; }
+.product-info { padding: 2rem; width: 100%; display: flex; flex-direction: column; flex-grow: 1; }
+.product-category { font-size: 0.7rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold-dark); margin-bottom: 0.75rem; font-weight: 500; }
+.product-name { font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; font-weight: 500; margin-bottom: 0.75rem; color: var(--text); }
+.product-rating { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1rem; font-size: 0.85rem; color: var(--text-muted); }
+.stars { color: var(--gold); font-size: 0.85rem; letter-spacing: 0.1em; }
+.product-price { display: flex; align-items: center; gap: 0.75rem; font-size: 1.3rem; color: var(--text); font-weight: 500; margin-top: auto; }
+.product-price .old-price { text-decoration: line-through; color: var(--text-muted); font-size: 1rem; font-weight: 300; }
+.product-price .save-tag { font-size: 0.6rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--pk-green); font-weight: 600; background: rgba(1,65,28,0.08); padding: 0.25rem 0.6rem; border-radius: 2px; }
+
+.reviews { background: transparent; overflow: hidden; }
+.reviews-slider { position: relative; overflow: hidden; mask-image: linear-gradient(90deg, transparent, white 5%, white 95%, transparent); -webkit-mask-image: linear-gradient(90deg, transparent, white 5%, white 95%, transparent); }
+.reviews-track { display: flex; gap: 2.5rem; animation: scroll-left 60s linear infinite; will-change: transform; }
+.reviews-slider:hover .reviews-track { animation-play-state: paused; }
+.review-card { flex: 0 0 450px; background: var(--white); border: 1px solid var(--gold); border-radius: var(--radius-md); padding: 3rem; box-shadow: 0 10px 30px rgba(189, 155, 96, 0.06); }
+
+.rating-system { background: transparent; }
+.rating-inner { display: grid; grid-template-columns: 1fr 1.2fr; gap: 6rem; align-items: center; }
+.rating-display { text-align: center; }
+.rating-big { font-family: 'Cormorant Garamond', serif; font-size: 8rem; line-height: 1; color: var(--gold-dark); font-weight: 300; }
+.rating-big span { color: var(--text-muted); font-size: 3.5rem; }
+.rating-form { background: var(--white); border: 1px solid var(--gold); border-radius: var(--radius-lg); padding: 4rem; box-shadow: 0 10px 40px rgba(189, 155, 96, 0.08); width: 100%; }
+.form-group { margin-bottom: 1.25rem; }
+.form-group label { display: block; font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-soft); margin-bottom: 0.5rem; font-weight: 500; }
+.form-input { width: 100%; padding: 0.9rem 1rem; background: var(--bg-light); border: 1px solid var(--gold); border-radius: 4px; font-family: inherit; font-size: 0.95rem; color: var(--text); transition: border-color 0.3s var(--ease); }
+.form-input:focus { outline: none; border-color: var(--gold-dark); background: var(--white); box-shadow: 0 0 0 4px rgba(189, 155, 96, 0.1); }
+
+.before-after { background: transparent; overflow: hidden; }
+.ba-inner { display: grid; grid-template-columns: 1fr 1.2fr; gap: 6rem; align-items: center; }
+.ba-slider { position: relative; aspect-ratio: 4/3; border-radius: var(--radius-lg); overflow: hidden; box-shadow: 0 30px 60px rgba(189, 155, 96, 0.15); user-select: none; border: 2px solid var(--gold); width: 100%; }
+.ba-slider img { width: 100%; height: 100%; object-fit: cover; }
+
+.newsletter { padding: 6rem 0; background: transparent; }
+.newsletter-inner { background: var(--white); border: 1px solid var(--gold); border-radius: var(--radius-lg); padding: 8rem 4rem; text-align: center; position: relative; overflow: hidden; box-shadow: 0 15px 50px rgba(189, 155, 96, 0.08); width: 100%; }
+.newsletter-inner h2 { font-size: clamp(2.5rem, 5vw, 4rem); color: var(--text); margin-bottom: 1.5rem; position: relative; z-index: 1; }
+.newsletter-inner h2 em { font-style: italic; color: var(--gold-dark); }
+
+.instagram { background: transparent; }
+.insta-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1.5rem; }
+.insta-item { position: relative; width: 100%; padding-top: 100%; overflow: hidden; cursor: pointer; border: 1px solid var(--gold); transition: all 0.3s var(--ease); box-shadow: 0 5px 15px rgba(189, 155, 96, 0.06); background: var(--bg-light); border-radius: var(--radius-sm); }
+.insta-item img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: contain; padding: 8px; background: var(--bg-light); transition: transform 0.6s var(--ease); }
+.insta-item:hover { box-shadow: 0 10px 30px rgba(189, 155, 96, 0.25); border-color: var(--gold-dark); }
+.insta-item:hover img { transform: scale(1.1); }
+
+.location-section { background: var(--bg-light); }
+.location-cards { display: flex; justify-content: center; gap: 2rem; margin-bottom: 3rem; flex-wrap: wrap; }
+.location-card { display: flex; align-items: flex-start; gap: 1rem; background: var(--white); padding: 1.5rem 2rem; border-radius: var(--radius-md); border: 1px solid var(--gold); box-shadow: var(--shadow-soft); }
+.location-card i { color: var(--gold); font-size: 1.5rem; margin-top: 0.25rem; }
+.location-card h4 { font-size: 1.1rem; margin-bottom: 0.25rem; font-family: 'Jost', sans-serif; font-weight: 500; }
+.location-card p { color: var(--text-soft); font-size: 0.95rem; }
+.map-container { height: 450px; border-radius: var(--radius-lg); overflow: hidden; border: 2px solid var(--gold); box-shadow: var(--shadow-md); }
+.map-container iframe { width: 100%; height: 100%; border: 0; }
+
+.footer { background: var(--bg-light); color: var(--text-soft); padding: 8rem 0 3rem; border-top: 1px solid var(--gold); }
+.footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1.2fr; gap: 4rem; margin-bottom: 5rem; }
+.footer-brand .logo { margin-bottom: 2rem; display: block; }
+.footer-brand .logo-img { height: 60px; }
+.footer h4 { color: var(--text) !important; margin-bottom: 1.5rem; font-family: 'Jost', sans-serif; font-size: 0.85rem; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; }
+.footer a { color: var(--text-soft) !important; transition: color 0.3s; cursor: pointer; } .footer a:hover { color: var(--gold-dark) !important; }
+.footer ul { display: flex; flex-direction: column; gap: 0.85rem; }
+.footer-social { display: flex; gap: 0.75rem; margin-top: 2rem; }
+.footer-social a { width: 44px; height: 44px; border-radius: 50%; background: transparent; display: flex; align-items: center; justify-content: center; border: 1px solid var(--gold) !important; color: var(--gold-dark) !important; transition: all 0.3s; }
+.footer-social a:hover { background: var(--gold) !important; color: var(--white) !important; }
+.footer-bottom { padding-top: 3rem; border-top: 1px solid var(--gold); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem; font-size: 0.9rem; color: var(--text-muted); }
+.footer-bottom-links { display: flex; gap: 2rem; }
+
+.back-top { position: fixed; bottom: 2.5rem; right: 2.5rem; width: 55px; height: 55px; border-radius: 50%; background: var(--gold); color: var(--white); border: 1px solid var(--gold); display: flex; align-items: center; justify-content: center; z-index: 900; opacity: 0; visibility: hidden; transform: translateY(20px); transition: all 0.4s var(--ease); box-shadow: var(--shadow-md); cursor: pointer; }
+.back-top:hover { background: var(--gold-dark); border-color: var(--gold-dark); transform: translateY(-3px); }
+.whatsapp-float { position: fixed; bottom: 2.5rem; left: 2.5rem; width: 60px; height: 60px; background-color: #25D366; color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; z-index: 900; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); transition: transform 0.3s ease; }
+.whatsapp-float:hover { background-color: #128C7E; transform: scale(1.1); color: #fff; }
+
+.reveal { opacity: 0; transform: translateY(50px); transition: opacity 1s var(--ease), transform 1s var(--ease); }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+.product-page { position: fixed; inset: 0; background: var(--bg-pearl); z-index: 9700; overflow-y: auto; opacity: 0; visibility: hidden; transition: opacity 0.5s var(--ease), visibility 0.5s var(--ease); }
+.product-page.active { opacity: 1; visibility: visible; }
+.pp-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; max-width: 1280px; margin: 0 auto; padding: 7rem 4rem 4rem; align-items: start; }
+.pp-image-wrapper { position: sticky; top: 6rem; }
+.pp-image-main { border-radius: var(--radius-md); overflow: hidden; border: 2px solid var(--gold); box-shadow: var(--shadow-md); background: var(--bg-light); position: relative; width: 100%; padding-top: 100%; }
+.pp-image-main img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: contain; padding: 1rem; background: var(--bg-light); display: block; transition: transform 0.6s var(--ease), opacity 0.4s ease; }
+.pp-image-main:hover img { transform: scale(1.03); }
+.pp-thumbs { display: flex; gap: 0.75rem; margin-top: 1rem; }
+.pp-thumb { width: 80px; height: 80px; border-radius: var(--radius-sm); overflow: hidden; border: 2px solid transparent; cursor: pointer; transition: all 0.3s var(--ease); background: var(--bg-light); flex-shrink: 0; }
+.pp-thumb:hover { border-color: var(--gold-light); transform: translateY(-2px); }
+.pp-thumb.active-thumb { border-color: var(--gold); box-shadow: 0 4px 15px rgba(189, 155, 96, 0.25); }
+.pp-thumb img { width: 100%; height: 100%; object-fit: contain; padding: 5px; display: block; }
+.pp-details { padding-top: 0.5rem; }
+.pp-details .product-category { font-size: 0.8rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold-dark); margin-bottom: 1.25rem; }
+.pp-details h1 { font-size: clamp(2.2rem, 4vw, 3.5rem); margin-bottom: 1rem; font-weight: 400; line-height: 1.15; }
+.pp-rating-row { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.5rem; }
+.pp-rating-row .stars { color: var(--gold); font-size: 1.1rem; letter-spacing: 0.1em; }
+.pp-rating-row span:last-child { font-size: 0.9rem; color: var(--text-muted); }
+.pp-price-block { display: flex; align-items: baseline; gap: 1rem; margin-bottom: 0.5rem; flex-wrap: wrap; }
+.pp-price-block .pp-current-price { font-size: 2rem; color: var(--text); font-weight: 500; }
+.pp-price-block .pp-old-price { font-size: 1.2rem; color: var(--text-muted); text-decoration: line-through; font-weight: 300; }
+.pp-price-block .pp-discount { font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--pk-green); font-weight: 600; background: rgba(1,65,28,0.08); padding: 0.3rem 0.8rem; border-radius: 2px; }
+.pp-accordions { margin: 2rem 0; border-top: 1px solid rgba(189,155,96,0.4); }
+.pp-accordion { border-bottom: 1px solid rgba(189,155,96,0.4); }
+.pp-accordion-header { display: flex; justify-content: space-between; align-items: center; padding: 1.2rem 0; cursor: pointer; font-family: 'Jost', sans-serif; font-size: 0.85rem; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text); transition: color 0.3s; user-select: none; }
+.pp-accordion-header:hover { color: var(--gold-dark); }
+.pp-accordion-header i { font-size: 0.75rem; transition: transform 0.35s var(--ease); color: var(--gold-dark); width: 20px; text-align: center; }
+.pp-accordion.active .pp-accordion-header i { transform: rotate(45deg); }
+.pp-accordion-body { max-height: 0; overflow: hidden; transition: max-height 0.45s var(--ease); }
+.pp-accordion.active .pp-accordion-body { max-height: 600px; }
+.pp-accordion-body-inner { padding-bottom: 1.5rem; color: var(--text-soft); font-size: 0.95rem; line-height: 1.9; }
+.pp-accordion-body-inner ul { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+.pp-accordion-body-inner ul li { padding-left: 1.5rem; position: relative; }
+.pp-accordion-body-inner ul li::before { content: '•'; position: absolute; left: 0; color: var(--gold); font-weight: 700; }
+.pp-qty-row { display: flex; align-items: center; gap: 1.25rem; margin-top: 2rem; margin-bottom: 0.75rem; }
+.pp-qty { display: flex; align-items: center; border: 1px solid var(--gold); border-radius: 2px; overflow: hidden; flex-shrink: 0; }
+.qty-btn { width: 50px; height: 52px; display: flex; align-items: center; justify-content: center; background: var(--bg-light); color: var(--text); font-size: 1.3rem; border: none; cursor: pointer; transition: all 0.3s; font-weight: 300; }
+.qty-btn:hover { background: var(--gold); color: var(--white); }
+#qtyValue { width: 52px; height: 52px; display: flex; align-items: center; justify-content: center; font-weight: 500; font-size: 1rem; border-left: 1px solid var(--gold); border-right: 1px solid var(--gold); background: var(--white); }
+.pp-add-cart { flex: 1; height: 52px; }
+.pp-close { position: fixed; top: 2rem; right: 2rem; z-index: 9800; background: var(--text); color: var(--white); width: 50px; height: 50px; border-radius: 50%; border: 1px solid var(--text); font-size: 1.5rem; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.3s var(--ease); }
+.pp-close:hover { background: var(--gold); border-color: var(--gold); transform: rotate(90deg); }
+
+.pp-order-form-wrapper { max-height: 0; overflow: hidden; transition: max-height 0.6s var(--ease), opacity 0.4s var(--ease); opacity: 0; }
+.pp-order-form-wrapper.open { max-height: 900px; opacity: 1; }
+.pp-order-form { margin-top: 1.5rem; padding: 2rem; background: var(--bg-light); border: 1px solid rgba(189,155,96,0.35); border-radius: var(--radius-md); }
+.pp-order-form-title { font-family: 'Jost', sans-serif; font-size: 0.75rem; font-weight: 500; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold-dark); margin-bottom: 1.25rem; display: flex; align-items: center; gap: 0.6rem; }
+.pp-order-form-title i { font-size: 0.85rem; }
+.pp-order-form .form-group { margin-bottom: 0.9rem; }
+.pp-order-form .form-group label { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-soft); margin-bottom: 0.4rem; font-weight: 500; }
+.pp-order-form .form-input { padding: 0.8rem 0.9rem; font-size: 0.9rem; background: var(--white); }
+.pp-order-form .form-input:focus { background: var(--white); }
+.pp-order-summary { margin-bottom: 1.25rem; padding: 1rem; background: var(--white); border: 1px solid rgba(189,155,96,0.25); border-radius: 4px; }
+.pp-order-summary .summary-label { font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 0.5rem; }
+.pp-order-summary .summary-product { display: flex; justify-content: space-between; align-items: center; }
+.pp-order-summary .item-name { font-weight: 500; font-size: 0.9rem; color: var(--text); }
+.pp-order-summary .item-price { font-weight: 600; font-size: 1.05rem; color: var(--text); }
+.pp-order-submit { width: 100%; height: 52px; margin-top: 0.5rem; }
+.pp-order-cancel { display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 0.75rem; font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-muted); cursor: pointer; transition: color 0.3s; background: none; border: none; font-family: inherit; }
+.pp-order-cancel:hover { color: var(--text); }
+
+select.form-input {
+  appearance: none; -webkit-appearance: none; -moz-appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23A68A4E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+  background-repeat: no-repeat; background-position: right 1rem center; background-size: 1.2rem; padding-right: 2.5rem;
+}
+
+.toast-notification { position: fixed; bottom: 2.5rem; left: 50%; transform: translateX(-50%) translateY(100px); background: var(--text); color: var(--white); padding: 1rem 2rem; border-radius: var(--radius-sm); font-size: 0.85rem; letter-spacing: 0.1em; z-index: 11000; opacity: 0; transition: all 0.4s var(--ease); box-shadow: var(--shadow-lg); white-space: nowrap; }
+.toast-notification.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } }
+
+/* Responsive Design */
+/* Tablet */
+@media (max-width: 1024px) {
+  .container { padding: 0 2rem; }
+  .product-grid { grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 3rem; } 
+  .nav-links { display: none; } 
+  .hamburger { display: flex; } 
+  .navbar { top: 0; } 
+  .pp-inner { gap: 3rem; padding: 6rem 2rem 3rem; } 
+  .ba-inner, .rating-inner { grid-template-columns: 1fr; gap: 4rem; } 
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  section { padding: 3rem 0 !important; } 
+  .section-header { margin-bottom: 3rem; } 
+  .section-title { font-size: 2rem; margin-bottom: 0.5rem; } 
+  .section-subtitle { font-size: 1rem; margin-bottom: 2rem; line-height: 1.6; }
+  
+  .container { width: 100%; padding: 0 16px; } 
+  .product-grid { 
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px; 
+  } 
+  .mobile-menu { width: 100%; max-width: 300px; padding: 5rem 1.5rem 2rem; } 
+  .mobile-menu a { font-size: 1.5rem; padding: 0.75rem 0; }
+  .logo-img { height: 40px; } 
+  .navbar.scrolled { border-bottom: none !important; }
+  .hero-banner { padding: 6rem 0 2rem; }
+  .hero-slider-wrapper { height: clamp(280px, 60vw, 400px); }
+  .hero-slide-overlay { background: linear-gradient(to bottom, rgba(20, 24, 21, 0.82) 0%, rgba(20, 24, 21, 0.6) 100%); padding: 2rem 1.5rem; align-items: center; text-align: center; }
+  .hero-slide-overlay .eyebrow { justify-content: center; } 
+  .hero-slide-overlay .eyebrow::after { content: ''; width: 40px; height: 1px; background: var(--gold-light); }
+  .slider-arrow { width: 40px; height: 40px; font-size: 0.9rem; } 
+  .slider-arrow.prev { left: 0.75rem; } 
+  .slider-arrow.next { right: 0.75rem; }
+  .slider-dot { width: 10px; height: 10px; }
+  .features-grid, .ba-inner, .rating-inner, .footer-grid, .contact-inner { grid-template-columns: 1fr !important; gap: 1.5rem; } 
+  .insta-grid { grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+  .rating-form, .welcome-card, .newsletter-inner { width: 100%; padding: 1.5rem; } 
+  .review-card { flex: 0 0 85%; padding: 1.5rem; } 
+  .rating-big { font-size: 5rem; } 
+  .newsletter-inner { padding: 3rem 1rem; } 
+  #newsletterForm { flex-direction: column; gap: 0.75rem; } 
+  #newsletterForm .form-input { width: 100%; margin-bottom: 0; }
+  .top-bar { font-size: 0.65rem; letter-spacing: 0.12em; } 
+  .navbar { top: 0; padding: 1rem 0; } 
+  .footer-grid { text-align: center; gap: 2.5rem; } 
+  .footer-brand .logo { justify-content: center; } 
+  .footer-social { justify-content: center; } 
+  .footer-bottom { flex-direction: column; text-align: center; }
+  .product-quick-add { opacity: 1; pointer-events: auto; }
+  .marquee-section { border-top: none !important; border-bottom: none !important; } 
+  .welcome-image { border-bottom: none !important; } 
+  .map-container { height: 300px; }
+  .pp-inner { grid-template-columns: 1fr !important; gap: 2rem; padding: 5rem 16px 3rem; }
+  .pp-image-wrapper { position: static; }
+  .pp-thumbs { gap: 0.5rem; }
+  .pp-thumb { width: 65px; height: 65px; }
+  .pp-close { top: 1rem; right: 1rem; width: 40px; height: 40px; font-size: 1.2rem; }
+  .pp-details h1 { font-size: 2rem; }
+  .pp-price-block .pp-current-price { font-size: 1.6rem; }
+  .pp-qty-row { flex-direction: column; } 
+  .pp-qty { width: 100%; } 
+  .qty-btn { flex: 1; } 
+  #qtyValue { flex: 1; } 
+  .pp-add-cart { width: 100%; }
+  .pp-order-form { padding: 1.25rem; }
+  .azadi-banner-inner { flex-direction: column; padding: 2.5rem 16px; gap: 1.5rem; }
+  .azadi-banner-text .azadi-percent-big { font-size: 4rem; }
+  .azadi-timer { gap: 0.6rem; }
+  .azadi-timer-item { padding: 0.4rem 0.7rem; min-width: 50px; }
+  .azadi-timer-item .timer-num { font-size: 1.4rem; }
+  .azadi-banner-deco .crescent-star { font-size: 1.5rem; top: 0.75rem; right: 1rem; }
+  .back-top, .whatsapp-float { width: 45px; height: 45px; font-size: 1.5rem; bottom: 1.5rem; }
+  .back-top { right: 1.5rem; }
+  .whatsapp-float { left: 1.5rem; }
+  
+  .product-info { padding: 1rem; } 
+  .product-name { font-size: 1.1rem; } 
+  .product-category { font-size: 0.6rem; margin-bottom: 0.5rem; } 
+  .product-rating { font-size: 0.7rem; margin-bottom: 0.5rem; } 
+  .stars { font-size: 0.7rem; } 
+  .product-price { font-size: 1rem; } 
+  .product-quick-add { padding: 0.75rem; font-size: 0.65rem; letter-spacing: 0.15em; margin-top: 1rem; min-height: 44px; } 
+  .product-badge { bottom: 0.5rem; left: 0.5rem; padding: 0.2rem 0.5rem; font-size: 0.6rem; } 
+  .wishlist-btn { top: 0.5rem; right: 0.5rem; width: 32px; height: 32px; font-size: 0.8rem; } 
+  .pp-thumb { width: 55px; height: 55px; } 
+}
+
+@media (max-width: 414px) { 
+  .section-title { font-size: 1.9rem; } 
+  .btn { padding: 1rem 1.5rem; font-size: 0.75rem; min-height: 46px; } 
+  .top-bar p { flex-wrap: wrap; justify-content: center; } 
+}
+</style>
+</head>
+<body>
+
+<div class="top-bar"><p><i class="fas fa-star azadi-star"></i> Azadi Sale — Flat <span class="azadi-percent">14% OFF</span> on Everything <i class="fas fa-star azadi-star"></i> Use Code: AZADI14 <i class="fas fa-star azadi-star"></i></p></div>
+
+<div class="loader" id="loader">
+  <div class="loader-logo"><img src="https://z-cdn-media.chatglm.cn/files/2d56caae-ee05-4f9a-9d6e-7966b5467397.png?auth_key=1884546801-3c666b58c2794526b3c4adfced31840a-0-fc075a88fa3442e2f99bd9a45872494f" alt="Pharma Vision Logo"></div>
+  <div class="loader-bar"></div>
+</div>
+
+<div class="welcome-overlay" id="welcomeOverlay">
+  <div class="welcome-card">
+    <div class="welcome-image"><img src="https://z-cdn-media.chatglm.cn/files/2d56caae-ee05-4f9a-9d6e-7966b5467397.png?auth_key=1884546801-3c666b58c2794526b3c4adfced31840a-0-fc075a88fa3442e2f99bd9a45872494f" alt="Pharma Vision Logo"></div>
+    <div class="welcome-body">
+      <div class="welcome-azadi-tag"><i class="fas fa-star"></i> AZADI SALE — 14% OFF + FREE SHIPPING</div>
+      <h2>Welcome to <em>Pharma Vision</em></h2>
+      <p>Experience the perfect synergy of pharmaceutical precision and nature's purest botanicals.</p>
+      <p style="font-size:0.85rem;color:var(--gold-dark);font-weight:500;">Celebrate August with 14% OFF sitewide!</p>
+      <button class="btn btn-primary" id="welcomeOk">Enter The Experience</button>
+    </div>
+  </div>
+</div>
+
+<div class="menu-overlay" id="menuOverlay"></div>
+
+<nav class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <div class="logo" data-page="home"><img src="https://z-cdn-media.chatglm.cn/files/2d56caae-ee05-4f9a-9d6e-7966b5467397.png?auth_key=1884546801-3c666b58c2794526b3c4adfced31840a-0-fc075a88fa3442e2f99bd9a45872494f" alt="Pharma Vision" class="logo-img"></div>
+    <ul class="nav-links">
+      <li><a data-page="home">Home</a></li>
+      <li><a data-page="shop">Shop</a></li>
+      <li><a data-page="collection">Collection</a></li>
+      <li><a data-page="reviews">Reviews</a></li>
+      <li><a href="https://www.instagram.com/pharma.visionpakistan" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a></li>
+      <li><a href="https://www.facebook.com/share/1G56ZMTkNX/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="nav-icon" aria-label="Search"><i class="fas fa-search"></i></button>
+      <button class="nav-icon" aria-label="Cart" id="cartBtn"><i class="fas fa-shopping-bag"></i><span class="cart-count" id="cartCount">0</span></button>
+      <button class="nav-icon" aria-label="Profile"><i class="far fa-user"></i></button>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu"><a data-page="home">Home</a><a data-page="shop">Shop</a><a data-page="collection">Collection</a><a data-page="reviews">Reviews</a></div>
+
+<div class="page-view active" id="view-home">
+  <section class="hero-banner">
+    <div class="container">
+      <div class="hero-slider-wrapper reveal" id="heroSlider">
+        <div class="hero-slide active-slide"><img src="https://z-cdn-media.chatglm.cn/files/d7e8593e-8993-4f27-8811-fe4f5bdecc8c.png?auth_key=1886526482-ca21170c72e14814bf44104b5999dfc8-0-7561af9f46870ab2610954bf40c12bef" alt="Corbifix-C Skin Brightening Cream"><div class="hero-slide-overlay"><div class="eyebrow">The Pharma Difference</div><h2 class="slide-heading">Hair <em>Fix Medicated</em> Shampoo</h2><p>Indulge in clinically formulated skincare, where pharmaceutical precision meets botanical purity.</p><button class="btn btn-gold" data-page="shop">Shop Now <i class="fas fa-arrow-right"></i></button></div></div>
+        <div class="hero-slide"><img src="https://z-cdn-media.chatglm.cn/files/7133b189-1087-45c7-9ed6-f15910f1320a.png?auth_key=1886526482-b83d11f3b6094b1881297ab5fd7f7bd9-0-01f39e7b181aed89f8bb02923214ad84" alt="Corbifix-C Skin Brightening Face Wash"><div class="hero-slide-overlay"><div class="eyebrow">The Pharma Difference</div><h2 class="slide-heading">Corbifix-C Face <em>Wash</em> </h2><p>Intense moisture infusion with multi-molecular hyaluronic acid for plump, dewy skin all day long.</p><button class="btn btn-gold" data-page="shop">Discover More <i class="fas fa-arrow-right"></i></button></div></div>
+        <div class="hero-slide"><img src="https://z-cdn-media.chatglm.cn/files/72ba08a4-4aab-436b-8b88-a1efc843e50b.png?auth_key=1886526482-01bf8cb5c32b489bac67aeb82e5544d6-0-40572feedbff764009a665645870cf1c" alt="Hairfix Hair Growth Oil"><div class="hero-slide-overlay"><div class="eyebrow">The Pharma Difference</div><h2 class="slide-heading">Hair Fix <em>Hair Growth</em> Oil</h2><p>Wake up to visibly smoother, firmer skin. Advanced retinol complex works while you sleep.</p><button class="btn btn-gold" data-page="collection">Shop The Cream <i class="fas fa-arrow-right"></i></button></div></div>
+        <div class="hero-slide"><img src="https://z-cdn-media.chatglm.cn/files/f16d755e-ed3b-4af3-b50d-a027901862f9.png?auth_key=1886526482-e3bd6d30054f4372a408cc6910c2df13-0-a2e6c79148ae74e4a4d0476cf1c6db57" alt="Hairfix Medicated Shampoo"><div class="hero-slide-overlay"><div class="eyebrow">The Pharma Difference</div><h2 class="slide-heading">Corbifix-C <em>cream</em> </h2><p>Potent 15% L-Ascorbic Acid formula that visibly fades dark spots and unveils a luminous glow.</p><button class="btn btn-gold" data-page="shop">Explore Now <i class="fas fa-arrow-right"></i></button></div></div>
+        <div class="hero-slide"><img src="https://z-cdn-media.chatglm.cn/files/f5a89f8d-774d-41e7-9956-48f713a5a29b.png?auth_key=1886526482-7c2d7ae7aece47dd987741dc6caf847c-0-64aaac632821c3f0bbdab312c8853c3b" alt="Softfix Moisturizing Lotion"><div class="hero-slide-overlay"><div class="eyebrow">The Pharma Difference</div><h2 class="slide-heading">Softfix Moisturizing<em>Lotion</em> </h2><p>Refine pores, control excess sebum, and strengthen your skin barrier with 10% Niacinamide.</p><button class="btn btn-gold" data-page="collection">Shop The Toner <i class="fas fa-arrow-right"></i></button></div></div>
+        <button class="slider-arrow prev" id="sliderPrev" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+        <button class="slider-arrow next" id="sliderNext" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
+        <div class="slider-dots" id="sliderDots"><button class="slider-dot active-dot" data-slide="0"></button><button class="slider-dot" data-slide="1"></button><button class="slider-dot" data-slide="2"></button><button class="slider-dot" data-slide="3"></button><button class="slider-dot" data-slide="4"></button></div>
+        <div class="slider-progress"><div class="slider-progress-fill" id="sliderProgress"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="azadi-banner">
+    <div class="azadi-banner-deco"><div class="deco-circle"></div><div class="deco-circle"></div><div class="deco-circle"></div><div class="crescent-star"><i class="fas fa-star-and-crescent"></i></div><div class="crescent-star-2"><i class="fas fa-star"></i></div></div>
+    <div class="azadi-banner-inner">
+      <div class="azadi-banner-text">
+        <div class="azadi-tag"><i class="fas fa-star"></i> AZADI SPECIAL</div>
+        <h2>Celebrate <em>Freedom</em></h2>
+        <div class="azadi-percent-big">14<span>%</span> OFF</div>
+        <p>Flat 14% off with free shipping on all skincare essentials. Because your skin deserves to celebrate too.</p>
+        <div class="azadi-timer" id="azadiTimer">
+          <div class="azadi-timer-item"><span class="timer-num" id="azadiDays">00</span><span class="timer-label">Days</span></div>
+          <div class="azadi-timer-item"><span class="timer-num" id="azadiHours">00</span><span class="timer-label">Hours</span></div>
+          <div class="azadi-timer-item"><span class="timer-num" id="azadiMins">00</span><span class="timer-label">Mins</span></div>
+          <div class="azadi-timer-item"><span class="timer-num" id="azadiSecs">00</span><span class="timer-label">Secs</span></div>
+        </div>
+        <button class="btn btn-azadi" data-page="shop">Shop The Sale <i class="fas fa-arrow-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="marquee-section" style="padding:2rem 0;"><div class="marquee-row"><div class="marquee-track"><span>CLINICAL LUXURY</span><span>PURE BOTANICALS</span><span>DERMATOLOGIST TESTED</span><span>VISIBLE TRANSFORMATION</span><span>CLINICAL LUXURY</span><span>PURE BOTANICALS</span><span>DERMATOLOGIST TESTED</span><span>VISIBLE TRANSFORMATION</span></div></div></section>
+  
+  <section class="products"><div class="container"><div class="section-header center reveal"><div class="eyebrow">Bestsellers</div><h2 class="section-title">Our Signature <em>Collection</em></h2><p class="section-subtitle">Loved by thousands, these meticulously formulated hero products deliver visible, lasting results — backed by clinical science and crafted with profound care.</p></div><div class="product-grid popularGrid"></div></div></section>
+  
+  <section class="before-after"><div class="container ba-inner"><div class="ba-content reveal"><div class="eyebrow">Real Results</div><h2 class="section-title">Visible transformation<br>in <em>4 weeks</em></h2><p style="color:var(--text-soft);margin-bottom:2rem;font-size:1.1rem;line-height:1.8;">Our signature Renewal Serum, formulated with a precise blend of retinol and bakuchiol, visibly diminishes fine lines, evens skin tone, and restores natural radiance.</p><button class="btn btn-primary" data-page="collection">Shop The Serum</button></div><div class="ba-slider reveal reveal-delay-2"><img src="https://i.pinimg.com/1200x/d1/d0/8b/d1d08bb9511386dc7c6cf907d3e6dd81.jpg" alt="Premium skincare results" width="1000" height="750" loading="lazy"></div></div></section>
+  
+  <section class="reviews"><div class="container"><div class="section-header center reveal"><div class="eyebrow">Testimonials</div><h2 class="section-title">Voices of <em>Transformation</em></h2><p class="section-subtitle">Authentic stories from our community. Real people, real results.</p></div></div><div class="reviews-slider reveal"><div class="reviews-track reviewsTrack"></div></div></section>
+  
+  <section class="newsletter"><div class="container"><div class="newsletter-inner reveal"><h2>Join The <em>Pharma</em> Circle</h2><p style="color:var(--text-soft);max-width:600px;margin:0 auto 3rem;position:relative;z-index:1;font-size:1.1rem;line-height:1.8;">Subscribe for early access to new formulations, exclusive offers, and expert skincare rituals. Enjoy 15% off your first order.</p><form id="newsletterForm" style="display:flex;gap:1rem;max-width:550px;margin:0 auto;position:relative;z-index:1;"><input type="email" class="form-input" placeholder="Enter your email address" required style="background:var(--bg-light);border:1px solid var(--gold);flex:1;border-radius:2px;"><button type="submit" class="btn btn-gold">Subscribe <i class="fas fa-arrow-right"></i></button></form></div></div></section>
+</div>
+
+<div class="page-view" id="view-shop">
+  <section class="products" style="padding-top:10rem;"><div class="container"><div class="section-header center reveal"><div class="eyebrow">Azadi Sale — 14% OFF</div><h2 class="section-title">Our Signature <em>Collection</em></h2><p class="section-subtitle">Loved by thousands, these meticulously formulated hero products deliver visible, lasting results.</p></div><div class="product-grid productsGrid"></div></div></section>
+  <section class="location-section"><div class="container"><div class="section-header center reveal"><div class="eyebrow">Find Us</div><h2 class="section-title">Shop <em>Location</em></h2><p class="section-subtitle">Visit our physical store to experience Pharma Vision firsthand.</p></div><div class="location-cards reveal"><div class="location-card"><i class="fas fa-map-marker-alt"></i><div><h4>Address</h4><p>Korangi Industrial Area, Karachi</p></div></div><div class="location-card"><i class="fas fa-phone"></i><div><h4>Call Us</h4><p>0323 2478661</p></div></div><div class="location-card"><i class="fas fa-envelope"></i><div><h4>Email</h4><p>pharma.vision23@gmail.com</p></div></div></div><div class="map-container reveal"><iframe src="https://www.google.com/maps?q=Korangi+Industrial+Area+Karachi&output=embed" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div></div></section>
+</div>
+
+<div class="page-view" id="view-collection">
+  <section class="products" style="padding-top:10rem;"><div class="container"><div class="section-header center reveal"><div class="eyebrow">Azadi Sale — 14% OFF</div><h2 class="section-title">Explore <em>Everything</em></h2><p class="section-subtitle">A complete ritual of cleansers, serums, treatments, and moisturizers for your daily self-care.</p></div><div class="product-grid productsGrid"></div></div></section>
+  <section class="instagram"><div class="container"><div class="section-header center reveal"><div class="eyebrow">Follow Us</div><h2 class="section-title">@pharma.<em>vision</em></h2><p class="section-subtitle">Tag us in your daily rituals for a chance to be featured.</p></div><div class="insta-grid instaGrid"></div></div></section>
+</div>
+
+<div class="page-view" id="view-reviews">
+  <section class="reviews" style="padding-top:10rem;"><div class="container"><div class="section-header center reveal"><div class="eyebrow">Testimonials</div><h2 class="section-title">Voices of <em>Transformation</em></h2><p class="section-subtitle">Authentic stories from our community.</p></div></div><div class="reviews-slider reveal"><div class="reviews-track reviewsTrack"></div></div></section>
+  <section class="rating-system"><div class="container"><div class="rating-inner reveal"><div class="rating-display"><div class="eyebrow" style="justify-content:center;">Average Rating</div><div class="rating-big">4.9<span>/5</span></div><p style="color:var(--text-soft);margin-top:1rem;">Based on 2,847 verified reviews</p></div><div class="rating-form"><div class="eyebrow">Rate Your Experience</div><form id="ratingForm"><div class="form-group"><label>Your Name</label><input type="text" class="form-input" placeholder="Enter your name" required></div><div class="form-group"><label>Rating</label><div id="starRating" style="display:flex;gap:0.5rem;font-size:1.8rem;color:var(--gold);cursor:pointer;"><i class="far fa-star" data-star="1"></i><i class="far fa-star" data-star="2"></i><i class="far fa-star" data-star="3"></i><i class="far fa-star" data-star="4"></i><i class="far fa-star" data-star="5"></i></div></div><div class="form-group"><label>Your Review</label><textarea class="form-input" rows="4" placeholder="Share your experience..." required style="resize:vertical;"></textarea></div><button type="submit" class="btn btn-primary" style="width:100%;">Submit Review <i class="fas fa-arrow-right"></i></button></form></div></div></div></section>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><img src="https://z-cdn-media.chatglm.cn/files/2d56caae-ee05-4f9a-9d6e-7966b5467397.png?auth_key=1884546801-3c666b58c2794526b3c4adfced31840a-0-fc075a88fa3442e2f99bd9a45872494f" alt="Pharma Vision" class="logo-img"></div>
+        <p style="color:var(--text-soft);line-height:1.8;font-size:0.95rem;">Clinically crafted, luxury skincare for healthy, radiant skin. Where pharmaceutical precision meets botanical purity.</p>
+        <div class="footer-social"><a href="https://www.instagram.com/pharma.visionpakistan" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a><a href="https://www.facebook.com/share/1G56ZMTkNX/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a><a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a></div>
+      </div>
+      <div><h4>Quick Links</h4><ul><li><a data-page="home">Home</a></li><li><a data-page="shop">Shop</a></li><li><a data-page="collection">Collection</a></li><li><a data-page="reviews">Reviews</a></li></ul></div>
+      <div><h4>Support</h4><ul><li><a href="#">Shipping Info</a></li><li><a href="#">Returns Policy</a></li><li><a href="#">FAQs</a></li><li><a href="#">Contact Us</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><i class="fas fa-map-marker-alt" style="color:var(--gold);margin-right:0.5rem;"></i>Korangi Industrial Area, Karachi</li><li><i class="fas fa-phone" style="color:var(--gold);margin-right:0.5rem;"></i>0323 2478661</li><li><i class="fas fa-envelope" style="color:var(--gold);margin-right:0.5rem;"></i>pharma.vision23@gmail.com</li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2026 Pharma Vision. All rights reserved.</span><div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div></div>
+  </div>
+</footer>
+
+<div class="product-page" id="productPage">
+  <button class="pp-close" id="ppClose"><i class="fas fa-times"></i></button>
+  <div class="pp-inner">
+    <div class="pp-image-wrapper">
+      <div class="pp-image-main"><img id="ppImage" src="" alt=""></div>
+      <div class="pp-thumbs" id="ppThumbs"></div>
+    </div>
+    <div class="pp-details">
+      <div class="product-category" id="ppCategory"></div>
+      <h1 id="ppName"></h1>
+      <div class="pp-rating-row"><span class="stars" id="ppStars"></span><span id="ppReviewCount"></span></div>
+      <div class="pp-price-block"><span class="pp-current-price" id="ppCurrentPrice"></span><span class="pp-old-price" id="ppOldPrice"></span><span class="pp-discount" id="ppDiscount"></span></div>
+      <div class="pp-accordions">
+        <div class="pp-accordion active"><div class="pp-accordion-header">Description <i class="fas fa-plus"></i></div><div class="pp-accordion-body"><div class="pp-accordion-body-inner" id="ppDesc"></div></div></div>
+        <div class="pp-accordion"><div class="pp-accordion-header">Key Ingredients <i class="fas fa-plus"></i></div><div class="pp-accordion-body"><div class="pp-accordion-body-inner" id="ppIngredients"></div></div></div>
+        <div class="pp-accordion"><div class="pp-accordion-header">How To Use <i class="fas fa-plus"></i></div><div class="pp-accordion-body"><div class="pp-accordion-body-inner" id="ppUsage"></div></div></div>
+      </div>
+      <div class="pp-qty-row">
+        <div class="pp-qty"><button class="qty-btn" id="qtyMinus">−</button><div id="qtyValue">1</div><button class="qty-btn" id="qtyPlus">+</button></div>
+        <button class="btn btn-primary pp-add-cart" id="ppAddCart">Add To Cart <i class="fas fa-shopping-bag"></i></button>
+      </div>
+      <div class="pp-order-form-wrapper" id="ppOrderWrapper">
+        <div class="pp-order-form">
+          <div class="pp-order-form-title"><i class="fas fa-truck-fast"></i> Complete Your Order</div>
+          <div class="pp-order-summary">
+            <div class="summary-label">Product Details</div>
+            <div class="summary-product"><span class="item-name" id="ppOrderItem"></span><span class="item-price" id="ppOrderPrice"></span></div>
+          </div>
+          <form id="ppOrderForm">
+            <div class="form-group"><label>Your Name *</label><input type="text" id="orderName" class="form-input" placeholder="Enter your full name" required></div>
+            <div class="form-group"><label>Phone Number *</label><input type="tel" id="orderPhone" class="form-input" placeholder="03XX XXXXXXX" required></div>
+            <div class="form-group"><label>Email Address</label><input type="email" id="orderEmail" class="form-input" placeholder="your@email.com"></div>
+            <div class="form-group"><label>Country *</label><select id="orderCountry" class="form-input" required><option value="">Select Country</option><option>Pakistan</option><option>UAE</option><option>Saudi Arabia</option><option>UK</option><option>USA</option><option>Canada</option><option>Australia</option><option>Other</option></select></div>
+            <div class="form-group"><label>Full Address *</label><textarea id="orderAddress" class="form-input" rows="3" placeholder="House/Flat #, Street, Area, City..." required style="resize:vertical;"></textarea></div>
+            <button type="submit" class="btn btn-whatsapp pp-order-submit">Send Order via WhatsApp <i class="fab fa-whatsapp"></i></button>
+          </form>
+          <button class="pp-order-cancel" id="ppOrderCancel"><i class="fas fa-arrow-left"></i> Cancel</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+<a href="https://wa.me/923232478661" target="_blank" class="whatsapp-float" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<div class="toast-notification" id="toast"></div>
+
+<script>
+const AZADI_DISCOUNT = 14;
+const WHATSAPP_NUMBER = '923232478661';
+const PRODUCTS = [
+  { id:1, name:"Corbifix-C Brightening Face Wash", category:"Cleanser", price:1080, rating:4.9, reviews:342, badge:"azadi", badgeText:"AZADI 14%", image:"https://z-cdn-media.chatglm.cn/files/cb36a295-8252-4be4-a9d5-671d57a8abb5.png?auth_key=1887154560-a10de7ca545245908806f102bb87fd83-0-826b62a48990e09cb7ba2a1294d19d53", desc:"Corbifix-C Face Wash is a gentle facial cleanser that helps remove dirt, excess oil, and impurities from the skin. It cleanses the face and leaves the skin feeling fresh, clean, and refreshed.", ingredients:"<ul><li>Madagascar Centella Asiatica Extract (65%)</li><li>Panthenol (Vitamin B5)</li><li>Madecassoside</li><li>Asiaticoside</li><li>Hyaluronic Acid</li></ul>", usage:"<p>Apply a small amount of Corbifix-C Face Wash to wet skin. Gently massage in circular motions, avoiding the eye area. Rinse thoroughly with water and pat dry. Use 1–2 times daily or as directed on the product label.</p>", popular:true, images:["https://z-cdn-media.chatglm.cn/files/cb36a295-8252-4be4-a9d5-671d57a8abb5.png?auth_key=1887154560-a10de7ca545245908806f102bb87fd83-0-826b62a48990e09cb7ba2a1294d19d53"] },
+  { id:2, name:"Corbifix-C Brightening Serum", category:"Serum", price:1800, rating:4.8, reviews:518, badge:"azadi", badgeText:"AZADI 14%", image:"https://z-cdn-media.chatglm.cn/files/3a58e0b0-b395-4680-aa3b-108a00eb6e16.png?auth_key=1887154560-746017a3d6cf464a954c03fd245dc3dd-0-49d5dd05fe6cdb2920ed90b6a8e8a68b", desc:"Corbifix-C Serum is a lightweight facial serum formulated to support brighter-looking, smoother, and healthier-looking skin. It absorbs easily and can be incorporated into a daily skincare routine.", ingredients:"<ul><li>Sodium Hyaluronate (Multi-Molecular)</li><li>Low-MW Hyaluronic Acid</li><li>High-MW Hyaluronic Acid</li><li>Aloe Vera Extract</li><li>Vitamin B5</li></ul>", usage:"<p>Cleanse and dry your face. Apply a few drops of serum to the face and neck, then gently massage until absorbed. Follow with moisturizer. During the daytime, use sunscreen.", popular:true, images:["https://z-cdn-media.chatglm.cn/files/3a58e0b0-b395-4680-aa3b-108a00eb6e16.png?auth_key=1887154560-746017a3d6cf464a954c03fd245dc3dd-0-49d5dd05fe6cdb2920ed90b6a8e8a68b"] },
+  { id:3, name:"Corbifix-C Body Milk", category:"Body Lotion", price:1780, rating:4.9, reviews:276, badge:"azadi", badgeText:"AZADI 14%", image:"https://z-cdn-media.chatglm.cn/files/6c869fee-ecad-4084-a8a7-9110737987f2.png?auth_key=1887154560-e5d700eaba354832b929dd143994345c-0-1df2c6d1863b0ab1c4daad25850912c0", desc:"Corbifix-C Body Milk is a lightweight body moisturizer designed to help nourish and hydrate the skin. It helps keep the skin soft, smooth, and moisturized while providing a fresh and comfortable feel.", ingredients:"<ul><li>Encapsulated Retinol (0.3%)</li><li>Bakuchiol</li><li>Squalane</li><li>Shea Butter</li><li>Niacinamide</li></ul>", usage:"<p> Apply an adequate amount of Corbifix-C Body Milk to clean, dry skin. Gently massage over the body until fully absorbed. Use daily, especially after bathing or whenever the skin feels dry.</p>", popular:true, images:["https://z-cdn-media.chatglm.cn/files/6c869fee-ecad-4084-a8a7-9110737987f2.png?auth_key=1887154560-e5d700eaba354832b929dd143994345c-0-1df2c6d1863b0ab1c4daad25850912c0"] },
+  { id:4, name:"Hairfix Hair Growth Oil", category:"Hair Oil", price:980, rating:4.8, reviews:431, badge:"azadi", badgeText:"AZADI 14%", image:"https://z-cdn-media.chatglm.cn/files/a23b674d-0d6e-456b-b4c4-de39661775ed.png?auth_key=1887154560-596dbbf1be744c52b8d9e2b2c1fa5aad-0-bc9ff8ce65f8fe0489ebca42a2ea4521", desc:"Vitamin C Brightening Serum is a lightweight facial serum formulated to help improve the appearance of dull, uneven-looking skin. It helps support a brighter, smoother, and more radiant-looking complexion while providing antioxidant care.", ingredients:"<ul><li>15% L-Ascorbic Acid</li><li>Vitamin E (Tocopherol)</li><li>Ferulic Acid</li><li>Hyaluronic Acid</li><li>Alpha-Arbutin</li></ul>", usage:"<p>Apply a small amount of oil to the scalp and hair roots. Gently massage with fingertips for a few minutes. Leave it on according to the product label, then wash with a mild shampoo if needed. Use regularly as directed</p>", popular:true, images:["https://z-cdn-media.chatglm.cn/files/a23b674d-0d6e-456b-b4c4-de39661775ed.png?auth_key=1887154560-596dbbf1be744c52b8d9e2b2c1fa5aad-0-bc9ff8ce65f8fe0489ebca42a2ea4521"] },
+  { id:5, name:"Hairfix-Pro Shampoo", category:"Shampoo", price:1640, rating:4.7, reviews:389, badge:"azadi", badgeText:"AZADI 14%", image:"https://z-cdn-media.chatglm.cn/files/1121eda0-e29e-4e79-83b1-5669c529d30e.png?auth_key=1887154560-8ff32f95ca424ebcb18e38cb60a39f1d-0-4948c1cec0eec87573ee6d6cd15ae5bf", desc:"Hair-Fix Pro Shampoo is a cleansing shampoo designed to remove dirt, excess oil, and impurities from the scalp and hair. It helps leave hair feeling clean, fresh, soft, and manageable.", ingredients:"<ul><li>10% Niacinamide</li><li>Zinc PCA</li><li>Centella Extract</li><li>Green Tea Extract</li><li>Witch Hazel</li></ul>", usage:"<p>Wet hair thoroughly with water. Apply an adequate amount of shampoo to the scalp and hair. Gently massage into a rich lather, then rinse thoroughly with water. Repeat if necessary. Use regularly according to your hair-care routine.</p>", popular:true, images:["https://z-cdn-media.chatglm.cn/files/1121eda0-e29e-4e79-83b1-5669c529d30e.png?auth_key=1887154560-8ff32f95ca424ebcb18e38cb60a39f1d-0-4948c1cec0eec87573ee6d6cd15ae5bf"] },
+  { id:6, name:"Zitfix Anti Acne Face Wash", category:"Face Wash", price:980, rating:4.9, reviews:198, badge:"new", badgeText:"NEW", image:"https://z-cdn-media.chatglm.cn/files/d952972e-01a5-44f4-8421-e8b464cd9112.png?auth_key=1887154560-ee16c675559745c29832c56c7d4f5a2e-0-1d591f0f4f7619cf23c9c8b4c2c64e61", desc:"Zitfix Acne Face Wash is a facial cleanser designed for acne-prone and oily skin. It helps remove excess oil, dirt, and impurities from the skin, leaving the face feeling clean, fresh, and refreshed.", ingredients:"<ul><li>Centella Asiatica Extract</li><li>Tea Tree Oil</li><li>Panthenol (Vitamin B5)</li><li>Allantoin</li><li>Madecassoside</li></ul>", usage:"<p>Wet your face with water and apply a small amount of face wash. Gently massage in circular motions, avoiding the eye area. Rinse thoroughly with water and pat dry. Use as directed on the product label.</p>", popular:true, images:["https://z-cdn-media.chatglm.cn/files/d952972e-01a5-44f4-8421-e8b464cd9112.png?auth_key=1887154560-ee16c675559745c29832c56c7d4f5a2e-0-1d591f0f4f7619cf23c9c8b4c2c64e61"] },
+  { id:7, name:"Hairfix Anti Dandruff Shampoo", category:"Hair Care", price:940, rating:4.8, reviews:167, badge:"new", badgeText:"NEW", image:"https://z-cdn-media.chatglm.cn/files/2202c056-5667-4459-aae5-2653cbbf9cc9.png?auth_key=1787215569-81746573d0ca49d5b95dd6bf2f32de20-0-3babe5f4b3193b8c642d248fa9ef9927", desc:"Hairfix Medicated Shampoo is a specially formulated shampoo designed to cleanse the scalp and hair while helping maintain a clean, healthy-looking scalp. It helps remove excess oil, dirt, and buildup, leaving the hair feeling fresh and clean.", ingredients:"<ul><li>Zinc Pyrithione</li><li>Climbazole</li><li>Piroctone Olamine</li><li>Tea Tree Oil</li><li>Ketoconazole</li></ul>", usage:"<p>Wet the hair and scalp thoroughly. Apply an adequate amount of shampoo and gently massage into the scalp. Leave for the recommended time mentioned on the product label, then rinse thoroughly with water. Use as directed by the product label or healthcare professional.</p>", popular:true, images:["https://z-cdn-media.chatglm.cn/files/cb962dd7-c217-4c95-bc44-8630e7d4915a.png?auth_key=1886528070-44c093f00df647069b05f6302bc88ab4-0-8da1b3c3300810481ee3644bab81b159"] },
+  { id:8, name:"Zitfix Anti Acne Cream", category:"Treatment", price:650, rating:4.7, reviews:624, badge:"azadi", badgeText:"AZADI 14%", image:"https://z-cdn-media.chatglm.cn/files/fdf73086-a98d-4df0-b409-a7d41e5f44c0.png?auth_key=1887154560-69a27760794448d59ae1a9f391899f2d-0-93c26e4aac95dc4fbcddd4322b1b490d", desc:"Zitfix Acne Cream is a topical skincare cream formulated for acne-prone skin. It helps improve the appearance of blemishes and supports cleaner, smoother-looking skin.", ingredients:"<ul><li>Centella Extract</li><li>Green Tea Extract</li><li>Ceramide NP</li><li>Hydrolyzed Collagen</li><li>Allantoin</li></ul>", usage:"<p>Cleanse and gently dry the affected area. Apply a small amount of cream to the affected areas as directed on the product label. Avoid contact with the eyes, lips, and other sensitive areas. Wash your hands after application.</p>", popular:true, images:["https://z-cdn-media.chatglm.cn/files/fdf73086-a98d-4df0-b409-a7d41e5f44c0.png?auth_key=1887154560-69a27760794448d59ae1a9f391899f2d-0-93c26e4aac95dc4fbcddd4322b1b490d"] },
+  { id:9, name:"Sunfix SC Gel", category:"Sun Care", price:2100, rating:4.8, reviews:445, badge:"azadi", badgeText:"AZADI 14%", image:"https://z-cdn-media.chatglm.cn/files/d6c89d56-9ce5-409d-a660-a1a25a4cbaa8.png?auth_key=1887154560-4497b825dbaf4a039fa8c378d4ca9c42-0-dba0d1bb6cc273be8fa2431e736baa72", desc:"Sunfix SC Gel is a lightweight skincare gel designed to provide soothing and moisturizing care for the skin. Its gel texture absorbs easily and helps leave the skin feeling fresh, comfortable, and hydrated.", ingredients:"<ul><li>Zinc Oxide & Titanium Dioxide</li><li>Niacinamide</li><li>Centella Extract</li><li>Vitamin E</li><li>Hyaluronic Acid</li></ul>", usage:"<p>Apply a small amount of gel to clean, dry skin and gently spread until absorbed. Use as directed on the product packaging. Avoid contact with the eyes.</p>", popular:true, images:["https://z-cdn-media.chatglm.cn/files/d6c89d56-9ce5-409d-a660-a1a25a4cbaa8.png?auth_key=1887154560-4497b825dbaf4a039fa8c378d4ca9c42-0-dba0d1bb6cc273be8fa2431e736baa72"] },
+  { id:10, name:"Corbix-C Serum", category:"Serum", price:1800, rating:4.9, reviews:312, badge:"azadi", badgeText:"AZADI 14%", image:"https://z-cdn-media.chatglm.cn/files/3a58e0b0-b395-4680-aa3b-108a00eb6e16.png?auth_key=1887154560-746017a3d6cf464a954c03fd245dc3dd-0-49d5dd05fe6cdb2920ed90b6a8e8a68b", desc:"Corbifix-C Serum is a lightweight skincare serum formulated to help improve the appearance of dull and uneven-looking skin. It absorbs quickly into the skin and helps promote a brighter, smoother, and more radiant-looking complexion.", ingredients:"<ul><li>96% Snail Secretion Filtrate</li><li>Betaine</li><li>Sodium Hyaluronate</li><li>Panthenol</li><li>Arginine</li></ul>", usage:"<p>After cleansing, apply 2–3 drops of serum to the face and neck. Gently massage until fully absorbed. Follow with a moisturizer. For daytime use, apply sunscreen after the serum.</p>", popular:true, images:["https://z-cdn-media.chatglm.cn/files/3a58e0b0-b395-4680-aa3b-108a00eb6e16.png?auth_key=1887154560-746017a3d6cf464a954c03fd245dc3dd-0-49d5dd05fe6cdb2920ed90b6a8e8a68b"] },
+  
+  /* Extra items kept only for the Collection page */
+  { id:12, name:"Corbifix-C cream", category:"Moisturizers", price:2390, rating:4.8, reviews:287, badge:"new", badgeText:"NEW", image:"https://z-cdn-media.chatglm.cn/files/5c573c74-6897-4742-a691-e5e275388b13.png?auth_key=1787215660-e8c8e44ea0534ea8a546b1f4d672592c-0-1647ab0e74f0d07ed71909fa44d9d748", desc:"A deeply nourishing moisturizer infused with marine collagen and peptides that plumps, firms, and restores elasticity for youthful, supple skin.", ingredients:"<ul><li>Marine Collagen</li><li>Acetyl Hexapeptide-8</li><li>Squalane</li><li>Ceramide Complex</li><li>Shea Butter</li></ul>", usage:"<p>Apply a generous amount to face and neck after serum, morning and evening. Gently massage in upward motions until fully absorbed.</p>", popular:false, images:["https://z-cdn-media.chatglm.cn/files/cb36a295-8252-4be4-a9d5-671d57a8abb5.png?auth_key=1887154560-a10de7ca545245908806f102bb87fd83-0-826b62a48990e09cb7ba2a1294d19d53"] },
+
+  /* 5 Final Products from Signature Collection */
+  { id:14, name:"Zitfix Anti Acne Serum", category:"Serum", price:1480, rating:4.9, reviews:203, badge:"new", badgeText:"NEW", image:"https://z-cdn-media.chatglm.cn/files/af9fc04f-6de4-4a0a-bbe1-3f1cd9a77064.png?auth_key=1787215749-253093241ce74c3d8c9dc86d5967c1c8-0-30856399c0bb6932ac35b6d11679dc3c", desc:"Zitfix Anti Acne Serum is a lightweight, fast-absorbing serum designed for acne and breakout-prone skin. It helps control excess oil, unclog pores, and reduce acne spots.", ingredients:"<ul><li>Salicylic Acid 2%</li><li>Niacinamide</li><li>Zinc PCA</li><li>Tea Tree Oil</li><li>Centella Asiatica Extract</li></ul>", usage:"<p>After cleansing, apply 2-3 drops to the face and neck. Gently pat until absorbed. Use 1-2 times daily. Follow with a moisturizer and sunscreen.</p>", popular:true, images:["https://z-cdn-media.chatglm.cn/files/446bd095-53a1-4414-bc35-d9587cfe3d61.png?auth_key=1886635144-d72a068777fb4c25a8639eee3875d1bb-0-8955982cc30ab21f89425832d9924f14"] },
+  { id:17, name:"Softfix Moisturising Soap", category:"Cleanser", price:280, rating:4.7, reviews:98, badge:"new", badgeText:"NEW", image:"https://z-cdn-media.chatglm.cn/files/319b99be-ebda-43fd-adfe-e65f13b6b3e6.png?auth_key=1787215815-32f2ff681e60498c8978adc5f3219720-0-8c711571cc6c8099f7ffd53f58169ce5", desc:"Softfix Moisturising Soap is a gentle, moisturizing cleanser bar enriched with nourishing ingredients. It cleanses gently while maintaining skin hydration, suitable for all skin types.", ingredients:"<ul><li>Glycerin</li><li>Shea Butter</li><li>Aloe Vera</li><li>Cocoa Butter</li><li>Vitamin E</li></ul>", usage:"<p>Wet skin and lather with the soap bar. Massage gently, then rinse thoroughly with water. Use 1-2 times daily for optimal skin hydration and cleansing.</p>", popular:true, images:["https://z-cdn-media.chatglm.cn/files/ee05fbb9-e0b1-447c-add3-16b9d3316065.png?auth_key=1886635144-5070cc1274014b3889818016470afdf0-0-af241ea960ff5f1747a59c9c45cb1e2b"] },
+  
+  /* 3 Newly Added Products */
+  { id:18, name:"SUNFIX Advanced Sunblock", category:"Sun Care", price:940, rating:4.9, reviews:210, badge:"azadi", badgeText:"AZADI 14%", image:"https://z-cdn-media.chatglm.cn/files/8a46feae-7bb8-462d-a73a-1360a8e60cb1.png?auth_key=1887158318-a4fcd4f24c8344dcb4d7ba67e76befa7-0-4b0d0c23900e3ce2014e44c41a2d30be", desc:"SUNFIX Advanced Sunblock is a broad-spectrum SPF 60+ PA+++ cream clinically proven to prevent sunburn and protect against UVA/UVB rays. It soothes sensitive skin and helps prevent premature aging. Suitable for all skin types (30ml).", ingredients:"<ul><li>Broad Spectrum SPF 60+</li><li>PA+++ Protection</li><li>Soothing Agents</li><li>UVA/UVB Filters</li><li>Anti-aging Complex</li></ul>", usage:"<p>Apply generously to exposed skin 15 minutes before sun exposure. Reapply every 2 hours or after swimming/sweating for continuous protection.</p>", popular:true, images:["https://z-cdn-media.chatglm.cn/files/8a46feae-7bb8-462d-a73a-1360a8e60cb1.png?auth_key=1887158318-a4fcd4f24c8344dcb4d7ba67e76befa7-0-4b0d0c23900e3ce2014e44c41a2d30be"] },
+  { id:19, name:"SCARFIL Silicon Scar Gel", category:"Treatment", price:1880, rating:4.8, reviews:142, badge:"new", badgeText:"NEW", image:"https://z-cdn-media.chatglm.cn/files/3a89a388-1cf6-49ea-87c5-0bb7e3f0790b.png?auth_key=1887158318-8d840c07494641af82040121e7e8d19d-0-50a126c4353a5534da911e14cf711586", desc:"SCARFIL Silicon Scar Gel features an advanced silicone formula clinically proven to reduce the appearance of scars. It is effective for acne scars, keloids, and stretch marks, leaving the skin smoother and more even-toned (30ml).", ingredients:"<ul><li>Advanced Silicone Formula</li><li>Clinically Proven Actives</li><li>Skin Smoothening Agents</li><li>Vitamin E</li></ul>", usage:"<p>Apply a thin layer to clean, dry scar tissue once or twice daily. Allow to dry completely before applying other skincare products or makeup.</p>", popular:true, images:["https://z-cdn-media.chatglm.cn/files/3a89a388-1cf6-49ea-87c5-0bb7e3f0790b.png?auth_key=1887158318-8d840c07494641af82040121e7e8d19d-0-50a126c4353a5534da911e14cf711586"] },
+  { id:20, name:"DE-COOL Cooling & Soothing Lotion", category:"Body Lotion", price:1870, rating:4.7, reviews:98, badge:"azadi", badgeText:"AZADI 14%", image:"https://z-cdn-media.chatglm.cn/files/71fb4935-5ce4-43e7-998d-bb79a35b0d54.png?auth_key=1887158318-a506b618152c4083bca06e7933792ad5-0-49f726867e68dc688574951b931113b3", desc:"DE-COOL Cooling & Soothing Lotion provides instant relief for prickly heat, old age pruritus, and insect bites. Its specialized formula reduces scratching and soothes irritated skin, leaving it feeling cool and comfortable (100ml).", ingredients:"<ul><li>Cooling Menthol</li><li>Soothing Aloe Vera</li><li>Calamine</li><li>Prickly Heat Relief Agents</li></ul>", usage:"<p>Apply to the affected areas of the skin as needed. Gently massage until fully absorbed. Use daily for relief from itching and irritation.</p>", popular:true, images:["https://z-cdn-media.chatglm.cn/files/71fb4935-5ce4-43e7-998d-bb79a35b0d54.png?auth_key=1887158318-a506b618152c4083bca06e7933792ad5-0-49f726867e68dc688574951b931113b3"] },
+  
+  /* Newly Added Product */
+  { id:21, name:"ZITFIX Acne Treatment", category:"Acne Care", price:1450, rating:4.8, reviews:150, badge:"azadi", badgeText:"AZADI 14%", image:"https://z-cdn-media.chatglm.cn/files/8a34d282-bce8-4d00-8011-88e9a2394c0e.png?auth_key=1887163272-2c19c6fdf4be4deda8866a41320ea05d-0-adc19e849f761bc9f4bc7929ec4141e8", desc:"ZITFIX provides maximum protection against all types of acne and oily skin. Formulated by PVP Pharma Vision Health Care Pakistan, it effectively targets acne while caring for your skin's health (80g).", ingredients:"<ul><li>Acne-fighting actives</li><li>Oil-control agents</li><li>Soothing extracts</li><li>Protective barrier ingredients</li></ul>", usage:"<p>Apply a thin layer to clean, dry skin affected by acne. Use daily for maximum protection against breakouts.</p>", popular:true, images:["https://z-cdn-media.chatglm.cn/files/8a34d282-bce8-4d00-8011-88e9a2394c0e.png?auth_key=1887163272-2c19c6fdf4be4deda8866a41320ea05d-0-adc19e849f761bc9f4bc7929ec4141e8"] }
+];
+
+const REVIEWS_DATA = [
+  { name:"Ayesha Khan", rating:5, text:"The Centella Ampoule completely transformed my skin. My redness is gone and my skin feels so calm and hydrated. Absolutely love Corbifix-C Face Wash is a gentle facial cleanser designed to remove dirt, excess oil, and impurities from the skin. It helps leave the skin feeling fresh, clean, and refreshed without making it feel overly dry.!", date:"Aug 2025" },
+  { name:"Fatima Noor", rating:5, text:"I've tried so many Vitamin C serums but this one actually works. My dark spots have faded significantly in just 3 weeks.", date:"Aug 2025" },
+  { name:"Sara Ahmed", rating:5, text:"The Retinol Night Cream is incredible. I wake up with plump, smooth skin every morning. No irritation at all.", date:"Jul 2025" },
+  { name:"Hira Malik", rating:4, text:"Hyaluronic Acid Serum gives me that glass skin look. The hydration lasts all day long.", date:"Jul 2025" },
+  { name:"Zainab Rizvi", rating:5, text:"Niacinamide Toner shrank my pores visibly. My T-zone is no longer an oil slick.", date:"Jul 2025" },
+  { name:"Mariam Siddiqui", rating:5, text:"The Snail Mucin Essence is like liquid gold for dehydrated skin. My skin looks so plump and dewy.", date:"Jun 2025" },
+  { name:"Nadia Hussain", rating:5, text:"SPF 50+ Sunscreen doesn't leave a white cast at all! Finally a sunscreen for deeper skin tones.", date:"Jun 2025" },
+  { name:"Amna Ali", rating:4, text:"Gentle Foam Cleanser removes all my makeup without drying my skin. Love the subtle herbal scent.", date:"Jun 2025" },
+  { name:"Tehreem Ashraf", rating:5, text:"AHA/BHA Solution cleared my textured skin in under a month. My pores look invisible now.", date:"May 2025" },
+  { name:"Rabia Iqbal", rating:5, text:"Peptide Eye Cream diminished my dark circles dramatically. I look so much more awake and fresh.", date:"May 2025" }
+];
+
+const INSTA_IMAGES = [
+  "https://z-cdn-media.chatglm.cn/files/cb36a295-8252-4be4-a9d5-671d57a8abb5.png?auth_key=1887154560-a10de7ca545245908806f102bb87fd83-0-826b62a48990e09cb7ba2a1294d19d53",
+  "https://z-cdn-media.chatglm.cn/files/3a58e0b0-b395-4680-aa3b-108a00eb6e16.png?auth_key=1887154560-746017a3d6cf464a954c03fd245dc3dd-0-49d5dd05fe6cdb2920ed90b6a8e8a68b",
+  "https://z-cdn-media.chatglm.cn/files/6c869fee-ecad-4084-a8a7-9110737987f2.png?auth_key=1887154560-e5d700eaba354832b929dd143994345c-0-1df2c6d1863b0ab1c4daad25850912c0",
+  "https://z-cdn-media.chatglm.cn/files/a23b674d-0d6e-456b-b4c4-de39661775ed.png?auth_key=1887154560-596dbbf1be744c52b8d9e2b2c1fa5aad-0-bc9ff8ce65f8fe0489ebca42a2ea4521",
+  "https://z-cdn-media.chatglm.cn/files/1121eda0-e29e-4e79-83b1-5669c529d30e.png?auth_key=1887154560-8ff32f95ca424ebcb18e38cb60a39f1d-0-4948c1cec0eec87573ee6d6cd15ae5bf",
+  "https://z-cdn-media.chatglm.cn/files/d952972e-01a5-44f4-8421-e8b464cd9112.png?auth_key=1887154560-ee16c675559745c29832c56c7d4f5a2e-0-1d591f0f4f7619cf23c9c8b4c2c64e61"
+];
+
+function getSalePrice(price) { return Math.round(price * (1 - AZADI_DISCOUNT / 100)); }
+function formatPrice(p) { return 'Rs. ' + p.toLocaleString(); }
+function getStarsHTML(rating) { let s = ''; for (let i = 1; i <= 5; i++) s += i <= Math.round(rating) ? '<i class="fas fa-star"></i>' : '<i class="far fa-star"></i>'; return s; }
+function showToast(msg) { const t = document.getElementById('toast'); if(t){ t.textContent = msg; t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 3000); } }
+
+function renderProductCard(p) {
+  const salePrice = getSalePrice(p.price);
+  const badgeClass = p.badge === 'azadi' ? 'azadi' : (p.badge === 'sale' ? 'sale' : (p.badge === 'new' ? 'new' : ''));
+  return `<div><div class="product-card" onclick="openProduct(${p.id})">
+    <div class="product-image">
+      <img src="${p.image}" alt="${p.name}" loading="lazy">
+      <div class="product-badge ${badgeClass}">${p.badgeText}</div>
+      <button class="wishlist-btn" onclick="event.stopPropagation();toggleWish(this)" aria-label="Wishlist"><i class="far fa-heart"></i></button>
+    </div>
+    <div class="product-info">
+      <div class="product-category">${p.category}</div>
+      <div class="product-name">${p.name}</div>
+      <div class="product-rating"><span class="stars">${getStarsHTML(p.rating)}</span> <span>${p.rating} (${p.reviews})</span></div>
+      <div class="product-price">
+        <span>${formatPrice(salePrice)}</span>
+        <span class="old-price">${formatPrice(p.price)}</span>
+        <span class="save-tag">Save 14%</span>
+      </div>
+    </div>
+    <div style="padding:0 2rem 2rem;"><button class="product-quick-add" onclick="event.stopPropagation();openProduct(${p.id})">Add To Cart <i class="fas fa-shopping-bag"></i></button></div>
+  </div></div>`;
+}
+
+function renderProducts() {
+  /* Yahan change kiya hai: Ab Home (popularGrid), Shop (popularGrid) aur Collection (productsGrid) teeno par saare products (17) show honge */
+  const all = PRODUCTS;
+  document.querySelectorAll('.popularGrid, .productsGrid').forEach(g => g.innerHTML = all.map(renderProductCard).join(''));
+}
+
+function renderReviews() {
+  const doubled = [...REVIEWS_DATA, ...REVIEWS_DATA];
+  document.querySelectorAll('.reviewsTrack').forEach(t => {
+    t.innerHTML = doubled.map(r => `<div class="review-card">
+      <div style="display:flex;align-items:center;gap:0.75rem;margin-bottom:1.5rem;">
+        <div style="width:48px;height:48px;border-radius:50%;background:var(--bg-tint);display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--gold-dark);font-weight:600;border:1px solid var(--gold);">${r.name.charAt(0)}</div>
+        <div><div style="font-weight:500;font-size:0.95rem;">${r.name}</div><div style="font-size:0.75rem;color:var(--text-muted);">${r.date}</div></div>
+      </div>
+      <div class="stars" style="margin-bottom:1rem;">${getStarsHTML(r.rating)}</div>
+      <p style="color:var(--text-soft);line-height:1.8;font-size:0.95rem;">"${r.text}"</p>
+    </div>`).join('');
+  });
+}
+
+function renderInsta() {
+  document.querySelectorAll('.instaGrid').forEach(g => {
+    g.innerHTML = INSTA_IMAGES.map(img => `<div class="insta-item"><img src="${img}" alt="Pharma Vision Instagram" loading="lazy"><div style="position:absolute;inset:0;background:rgba(20,24,21,0.4);display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity 0.3s;" onmouseenter="this.style.opacity=1" onmouseleave="this.style.opacity=0"><i class="fab fa-instagram" style="color:#fff;font-size:2rem;"></i></div></div>`).join('');
+  });
+}
+
+let currentProductId = null;
+let currentQty = 1;
+
+function changeMainImage(src, thumbEl) {
+  const mainImg = document.getElementById('ppImage');
+  if(!mainImg) return;
+  mainImg.style.opacity = '0';
+  setTimeout(() => { mainImg.src = src; mainImg.style.opacity = '1'; }, 200);
+  document.querySelectorAll('.pp-thumb').forEach(t => t.classList.remove('active-thumb'));
+  if (thumbEl) thumbEl.classList.add('active-thumb');
+}
+
+function openProduct(id) {
+  const p = PRODUCTS.find(x => x.id === id);
+  if (!p) return;
+  currentProductId = id;
+  currentQty = 1;
+  const salePrice = getSalePrice(p.price);
+  
+  const ppImage = document.getElementById('ppImage');
+  if(ppImage) {
+    ppImage.src = p.images[0];
+    ppImage.alt = p.name;
+    ppImage.style.opacity = '1';
+  }
+  
+  const thumbsEl = document.getElementById('ppThumbs');
+  if (thumbsEl) {
+    if (p.images.length > 1) {
+      thumbsEl.style.display = 'flex';
+      thumbsEl.innerHTML = p.images.map((img, i) =>
+        `<div class="pp-thumb ${i === 0 ? 'active-thumb' : ''}" onclick="changeMainImage('${img}', this)"><img src="${img}" alt="${p.name} view ${i+1}" loading="lazy"></div>`
+      ).join('');
+    } else {
+      thumbsEl.style.display = 'none';
+      thumbsEl.innerHTML = ''; 
+    }
+  }
+
+  const setText = (id, text) => { const el = document.getElementById(id); if(el) el.textContent = text; };
+  const setHTML = (id, html) => { const el = document.getElementById(id); if(el) el.innerHTML = html; };
+
+  setText('ppCategory', p.category);
+  setText('ppName', p.name);
+  setHTML('ppStars', getStarsHTML(p.rating));
+  setText('ppReviewCount', `${p.rating} (${p.reviews} reviews)`);
+  setText('ppCurrentPrice', formatPrice(salePrice));
+  setText('ppOldPrice', formatPrice(p.price));
+  setText('ppDiscount', `AZADI ${AZADI_DISCOUNT}% OFF`);
+  setHTML('ppDesc', `<p>${p.desc}</p>`);
+  setHTML('ppIngredients', p.ingredients);
+  setHTML('ppUsage', p.usage);
+  setText('qtyValue', '1');
+  setText('ppOrderItem', p.name);
+  setText('ppOrderPrice', formatPrice(salePrice));
+  
+  const wrapper = document.getElementById('ppOrderWrapper');
+  if(wrapper) wrapper.classList.remove('open');
+  
+  const form = document.getElementById('ppOrderForm');
+  if(form) form.reset();
+  
+  document.querySelectorAll('.pp-accordion').forEach((a, i) => a.classList.toggle('active', i === 0));
+  
+  const productPage = document.getElementById('productPage');
+  if(productPage) {
+    productPage.classList.add('active');
+    document.body.style.overflow = 'hidden';
+    productPage.scrollTop = 0;
+  }
+}
+
+function closeProduct() {
+  const productPage = document.getElementById('productPage');
+  if(productPage) {
+    productPage.classList.remove('active');
+    document.body.style.overflow = '';
+  }
+  currentProductId = null;
+}
+
+function toggleWish(btn) {
+  if(!btn) return;
+  btn.classList.toggle('active-wish');
+  const icon = btn.querySelector('i');
+  if (btn.classList.contains('active-wish')) { if(icon) icon.className = 'fas fa-heart'; showToast('Added to wishlist!'); }
+  else { if(icon) icon.className = 'far fa-heart'; showToast('Removed from wishlist'); }
+}
+
+let currentSlide = 0;
+const totalSlides = 5;
+let sliderInterval;
+
+function goToSlide(n) {
+  const slides = document.querySelectorAll('.hero-slide');
+  const dots = document.querySelectorAll('.slider-dot');
+  const progress = document.getElementById('sliderProgress');
+  slides.forEach(s => s.classList.remove('active-slide'));
+  dots.forEach(d => d.classList.remove('active-dot'));
+  currentSlide = ((n % totalSlides) + totalSlides) % totalSlides;
+  if(slides[currentSlide]) slides[currentSlide].classList.add('active-slide');
+  if(dots[currentSlide]) dots[currentSlide].classList.add('active-dot');
+  if(progress) {
+    progress.classList.remove('animate'); 
+    void progress.offsetWidth; 
+    progress.classList.add('animate');
+  }
+}
+
+function startSlider() { 
+  if(sliderInterval) clearInterval(sliderInterval);
+  sliderInterval = setInterval(() => goToSlide(currentSlide + 1), 3500); 
+}
+
+function resetSlider() { 
+  clearInterval(sliderInterval); 
+  startSlider(); 
+}
+
+function updateAzadiTimer() {
+  const target = new Date('2025-08-31T23:59:59').getTime();
+  let diff = Math.max(0, target - Date.now());
+  const setVal = (id, val) => { const el = document.getElementById(id); if(el) el.textContent = val; };
+  setVal('azadiDays', String(Math.floor(diff / 86400000)).padStart(2, '0'));
+  setVal('azadiHours', String(Math.floor((diff % 86400000) / 3600000)).padStart(2, '0'));
+  setVal('azadiMins', String(Math.floor((diff % 3600000) / 60000)).padStart(2, '0'));
+  setVal('azadiSecs', String(Math.floor((diff % 60000) / 1000)).padStart(2, '0'));
+}
+
+function navigateTo(page) {
+  document.querySelectorAll('.page-view').forEach(v => v.classList.remove('active'));
+  const target = document.getElementById('view-' + page);
+  if (target) target.classList.add('active');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  closeMobileMenu();
+  setTimeout(initReveals, 100);
+}
+
+function openMobileMenu() { 
+  const m = document.getElementById('mobileMenu'); 
+  const o = document.getElementById('menuOverlay'); 
+  const h = document.getElementById('hamburger'); 
+  if(m) m.classList.add('active'); 
+  if(o) o.classList.add('active'); 
+  if(h) h.classList.add('active'); 
+}
+
+function closeMobileMenu() { 
+  const m = document.getElementById('mobileMenu'); 
+  const o = document.getElementById('menuOverlay'); 
+  const h = document.getElementById('hamburger'); 
+  if(m) m.classList.remove('active'); 
+  if(o) o.classList.remove('active'); 
+  if(h) h.classList.remove('active'); 
+}
+
+function initReveals() {
+  const obs = new IntersectionObserver((entries) => { 
+    entries.forEach(e => { 
+      if (e.isIntersecting) { 
+        e.target.classList.add('visible'); 
+        obs.unobserve(e.target); 
+      } 
+    }); 
+  }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+  document.querySelectorAll('.reveal:not(.visible)').forEach(el => obs.observe(el));
+}
+
+let selectedRating = 0;
+
+window.onload = function() {
+  // 1. Hide Loader and Show Welcome (Safer execution)
+  setTimeout(function() {
+    var loader = document.getElementById('loader');
+    if (loader) {
+      loader.classList.add('hidden');
+    }
+    setTimeout(function() {
+      var welcome = document.getElementById('welcomeOverlay');
+      if (welcome) {
+        welcome.classList.add('active');
+      }
+    }, 400);
+  }, 2000);
+
+  // 2. Event Listeners
+  var welcomeOk = document.getElementById('welcomeOk');
+  if (welcomeOk) {
+    welcomeOk.addEventListener('click', function() {
+      var welcome = document.getElementById('welcomeOverlay');
+      if (welcome) welcome.classList.remove('active');
+      startSlider();
+    });
+  }
+
+  var sliderPrev = document.getElementById('sliderPrev');
+  if (sliderPrev) sliderPrev.addEventListener('click', function() { goToSlide(currentSlide - 1); resetSlider(); });
+
+  var sliderNext = document.getElementById('sliderNext');
+  if (sliderNext) sliderNext.addEventListener('click', function() { goToSlide(currentSlide + 1); resetSlider(); });
+
+  document.querySelectorAll('.slider-dot').forEach(function(dot) {
+    dot.addEventListener('click', function() { goToSlide(parseInt(dot.dataset.slide)); resetSlider(); });
+  });
+
+  document.querySelectorAll('[data-page]').forEach(function(el) {
+    el.addEventListener('click', function() { navigateTo(el.dataset.page); });
+  });
+
+  var hamburger = document.getElementById('hamburger');
+  if (hamburger) {
+    hamburger.addEventListener('click', function() {
+      var mobileMenu = document.getElementById('mobileMenu');
+      if (mobileMenu) {
+        if (mobileMenu.classList.contains('active')) {
+          closeMobileMenu();
+        } else {
+          openMobileMenu();
+        }
+      }
+    });
+  }
+
+  var menuOverlay = document.getElementById('menuOverlay');
+  if (menuOverlay) menuOverlay.addEventListener('click', closeMobileMenu);
+
+  window.addEventListener('scroll', function() {
+    var navbar = document.getElementById('navbar');
+    if (navbar) navbar.classList.toggle('scrolled', window.scrollY > 60);
+    
+    var bt = document.getElementById('backTop');
+    if (bt) {
+      if (window.scrollY > 600) { 
+        bt.style.opacity = '1'; 
+        bt.style.visibility = 'visible'; 
+        bt.style.transform = 'translateY(0)'; 
+      } else { 
+        bt.style.opacity = '0'; 
+        bt.style.visibility = 'hidden'; 
+        bt.style.transform = 'translateY(20px)'; 
+      }
+    }
+  });
+
+  var backTop = document.getElementById('backTop');
+  if (backTop) backTop.addEventListener('click', function() { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+  var ppClose = document.getElementById('ppClose');
+  if (ppClose) ppClose.addEventListener('click', closeProduct);
+
+  var qtyMinus = document.getElementById('qtyMinus');
+  if (qtyMinus) qtyMinus.addEventListener('click', function() { 
+    if (currentQty > 1) { 
+      currentQty--; 
+      var qv = document.getElementById('qtyValue');
+      if(qv) qv.textContent = currentQty; 
+    } 
+  });
+
+  var qtyPlus = document.getElementById('qtyPlus');
+  if (qtyPlus) qtyPlus.addEventListener('click', function() { 
+    currentQty++; 
+    var qv = document.getElementById('qtyValue');
+    if(qv) qv.textContent = currentQty; 
+  });
+
+  var ppAddCart = document.getElementById('ppAddCart');
+  if (ppAddCart) {
+    ppAddCart.addEventListener('click', function() {
+      var wrapper = document.getElementById('ppOrderWrapper');
+      if (wrapper) {
+        wrapper.classList.add('open');
+        setTimeout(function() { wrapper.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }, 300);
+      }
+    });
+  }
+
+  var ppOrderCancel = document.getElementById('ppOrderCancel');
+  if (ppOrderCancel) ppOrderCancel.addEventListener('click', function() {
+    var wrapper = document.getElementById('ppOrderWrapper');
+    if (wrapper) wrapper.classList.remove('open');
+  });
+
+  var ppOrderForm = document.getElementById('ppOrderForm');
+  if (ppOrderForm) {
+    ppOrderForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+      var p = PRODUCTS.find(function(x) { return x.id === currentProductId; });
+      if (!p) return;
+      
+      var nameEl = document.getElementById('orderName');
+      var phoneEl = document.getElementById('orderPhone');
+      var emailEl = document.getElementById('orderEmail');
+      var countryEl = document.getElementById('orderCountry');
+      var addressEl = document.getElementById('orderAddress');
+
+      var name = nameEl ? nameEl.value.trim() : '';
+      var phone = phoneEl ? phoneEl.value.trim() : '';
+      var email = emailEl ? emailEl.value.trim() : '';
+      var country = countryEl ? countryEl.value : '';
+      var address = addressEl ? addressEl.value.trim() : '';
+
+      if (!name || !phone || !country || !address) { 
+        showToast('Please fill all required fields'); 
+        return; 
+      }
+      
+      var salePrice = getSalePrice(p.price);
+      var total = salePrice * currentQty;
+      var msg = `🛍️ *PHARMA VISION — NEW ORDER*\n\n👤 *Customer Details:*\n━━━━━━━━━━━━━━\n• Name: ${name}\n• Phone: ${phone}\n• Email: ${email || 'N/A'}\n• Country: ${country}\n• Address: ${address}\n\n📦 *Product Details:*\n━━━━━━━━━━━━━━\n• Product: ${p.name}\n• Category: ${p.category}\n• Unit Price: ${formatPrice(salePrice)} (Azadi ${AZADI_DISCOUNT}% OFF)\n• Original Price: ${formatPrice(p.price)}\n• Quantity: ${currentQty}\n• *Total Amount: ${formatPrice(total)}*\n\n🏷️ Promo Code: AZADI14\n📅 Date: ${new Date().toLocaleDateString('en-PK', {day:'numeric',month:'long',year:'numeric'})}\n\n✅ Please confirm my order. Thank you!`;
+      
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank');
+      showToast('Opening WhatsApp...');
+    });
+  }
+
+  document.querySelectorAll('.pp-accordion-header').forEach(function(h) {
+    h.addEventListener('click', function() { 
+      if(h.parentElement) h.parentElement.classList.toggle('active'); 
+    });
+  });
+
+  document.querySelectorAll('#starRating i').forEach(function(star) {
+    star.addEventListener('click', function() {
+      selectedRating = parseInt(star.dataset.star);
+      document.querySelectorAll('#starRating i').forEach(function(s, i) { 
+        s.className = i < selectedRating ? 'fas fa-star' : 'far fa-star'; 
+      });
+    });
+  });
+
+  var ratingForm = document.getElementById('ratingForm');
+  if (ratingForm) {
+    ratingForm.addEventListener('submit', function(e) { 
+      e.preventDefault(); 
+      if (selectedRating === 0) { 
+        showToast('Please select a rating'); 
+        return; 
+      } 
+      showToast('Thank you for your review!'); 
+      ratingForm.reset(); 
+      selectedRating = 0; 
+      document.querySelectorAll('#starRating i').forEach(function(s) { s.className = 'far fa-star'; }); 
+    });
+  }
+
+  var newsletterForm = document.getElementById('newsletterForm');
+  if (newsletterForm) {
+    newsletterForm.addEventListener('submit', function(e) { 
+      e.preventDefault(); 
+      showToast('Welcome to the Pharma Circle!'); 
+      newsletterForm.reset(); 
+    });
+  }
+
+  // 3. Render Content
+  renderProducts();
+  renderReviews();
+  renderInsta();
+  initReveals();
+  updateAzadiTimer();
+  setInterval(updateAzadiTimer, 1000);
+};
+</script>
+</body>
+</html>
